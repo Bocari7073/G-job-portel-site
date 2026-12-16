@@ -1,120 +1,448 @@
+
+/* =========================================
+   VARIABLES
+========================================= */
+
 :root {
-    --blue: #0429fc;       /* Bleu principal */
-    --orange: #ff8c00;     /* Orange principal */
-    --text-dark: #333;     
-    --text-light: #555;
-    --bg-light: #f8f9fc;
+    --blue: #0429fc;
+    --orange: #ff7f00;
+    --dark: #172033;
+    --text: #555;
+    --light: #f4f6fb;
+    --white: #ffffff;
+    --gradient: linear-gradient(135deg, #0429fc, #ff7f00);
 }
 
-/* ------------------ SECTION SERVICES ------------------ */
-section {
-    padding: 5rem 0;
-    background: var(--bg-light);
+/* =========================================
+   RÉGLAGES GÉNÉRAUX
+========================================= */
+
+* {
+    box-sizing: border-box;
 }
 
-/* Conteneur principal */
-.pro-left, .obje-width {
-    max-width: 1100px;
-    margin: 2rem auto 3rem auto;
-    padding: 2.5rem 3rem;
-    background: linear-gradient(135deg, #007BFF, #FF7F50); /* Dégradé bleu → orange */
-    border-radius: 15px;
-    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
-    transition: all 0.3s ease-in-out;
-    color: #fff;
+html {
+    scroll-behavior: smooth;
 }
 
-/* Effet hover */
-.pro-left:hover, .obje-width:hover {
-    transform: translateY(-7px);
-    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.2);
+body {
+    margin: 0;
+    font-family: 'Poppins', Arial, sans-serif;
+    color: var(--dark);
 }
 
-/* Titres principaux */
-.pro-left h1, .obje-width h1 {
-    text-align: center;
-    font-size: 2.8rem;
-    font-weight: 700;
-    margin-bottom: 1.5rem;
-    text-transform: uppercase;
-    letter-spacing: 1px;
-    color: #fff;
-    text-shadow: 1px 1px 3px rgba(0,0,0,0.2);
+.services-container {
+    width: 100%;
+    max-width: 1150px;
+    margin: auto;
+    padding: 0 20px;
 }
 
-/* Sous-titres */
-.pro-left h2, .obje-width h2 {
-    font-size: 2rem;
-    font-weight: 700;
-    margin-bottom: 1rem;
+/* =========================================
+   BANNIÈRE PRINCIPALE
+========================================= */
+
+.services-hero {
     position: relative;
-    color: #fff;
+    min-height: 520px;
+    display: flex;
+    align-items: center;
+    overflow: hidden;
+
+    background:
+        url("../../images/main-image.jpg")
+        center / cover no-repeat;
 }
 
-.pro-left h2::after, .obje-width h2::after {
-    content: "";
-    width: 60px;
-    height: 4px;
-    background: #fff;
+.services-hero-overlay {
     position: absolute;
-    left: 0;
-    bottom: -8px;
-    border-radius: 5px;
+    inset: 0;
+    background: linear-gradient(
+        90deg,
+        rgba(4, 20, 65, 0.92),
+        rgba(4, 20, 65, 0.65),
+        rgba(4, 20, 65, 0.20)
+    );
 }
 
-/* Paragraphes */
-.pro-left p, .obje-width p {
-    font-size: 1.1rem;
+.services-hero-content {
+    position: relative;
+    z-index: 2;
+    width: 100%;
+    max-width: 1150px;
+    margin: auto;
+    padding: 70px 20px;
+    color: var(--white);
+}
+
+.hero-label,
+.section-label {
+    display: inline-block;
+    color: var(--orange);
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    margin-bottom: 15px;
+}
+
+.services-hero h1 {
+    font-size: clamp(38px, 5vw, 60px);
+    font-weight: 800;
+    line-height: 1.2;
+    margin: 0 0 20px;
+}
+
+.services-hero p {
+    max-width: 650px;
+    font-size: 18px;
     line-height: 1.8;
-    color: rgba(255,255,255,0.9);
-    margin-bottom: 1.5rem;
+    color: #eeeeee;
+    margin-bottom: 30px;
 }
 
-/* Liste stylisée */
-.pro-left ul, .obje-width ul {
-    margin-top: 1rem;
-    padding-left: 15px;
+/* Boutons */
+
+.services-btn {
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 50px;
+    padding: 0 28px;
+
+    background: var(--gradient);
+    color: var(--white);
+    text-decoration: none;
+
+    font-size: 15px;
+    font-weight: 700;
+    border-radius: 30px;
+
+    transition: 0.3s ease;
 }
 
-.pro-left ul li, .obje-width ul li {
-    margin: 12px 0;
-    font-size: 1.1rem;
-    color: #fff;
-    position: relative;
-    padding-left: 30px;
-    transition: transform 0.3s, color 0.3s;
+.services-btn:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+    filter: brightness(1.1);
 }
 
-.pro-left ul li::before, .obje-width ul li::before {
-    content: "✔";
-    color: #FFD700; /* Doré pour accent */
-    font-weight: bold;
-    position: absolute;
-    left: 0;
-    top: 0;
-    font-size: 1.2rem;
+/* =========================================
+   INTRODUCTION
+========================================= */
+
+.services-intro {
+    padding: 75px 0;
+    background: var(--white);
+    text-align: center;
 }
 
-.pro-left ul li:hover, .obje-width ul li:hover {
-    transform: translateX(5px);
-    color: #FFD700;
+.services-intro .services-container {
+    max-width: 900px;
 }
 
-/* Responsive */
-@media (max-width: 768px) {
-    .pro-left, .obje-width {
-        padding: 2rem;
+.services-intro h2,
+.section-heading h2 {
+    color: var(--dark);
+    font-size: 32px;
+    line-height: 1.3;
+    margin: 0 0 20px;
+}
+
+.services-intro p,
+.section-heading p {
+    color: var(--text);
+    font-size: 16px;
+    line-height: 1.9;
+}
+
+/* =========================================
+   LISTE DES SERVICES
+========================================= */
+
+.services-list-section {
+    padding: 80px 0;
+    background: var(--light);
+}
+
+.section-heading {
+    text-align: center;
+    max-width: 750px;
+    margin: 0 auto 45px;
+}
+
+.section-heading h2 {
+    margin-bottom: 15px;
+}
+
+.services-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.service-card {
+    background: var(--white);
+    padding: 30px 25px;
+    border-radius: 15px;
+    border: 1px solid #e9edf5;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.05);
+
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.service-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.12);
+}
+
+.service-icon {
+    width: 65px;
+    height: 65px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    background: rgba(4, 41, 252, 0.08);
+    border-radius: 15px;
+    margin-bottom: 20px;
+}
+
+.service-icon i {
+    font-size: 34px;
+    color: var(--blue);
+}
+
+.service-card h3 {
+    color: var(--dark);
+    font-size: 19px;
+    margin: 0 0 12px;
+}
+
+.service-card p {
+    color: var(--text);
+    font-size: 14px;
+    line-height: 1.8;
+    margin: 0;
+}
+
+/* =========================================
+   RECRUTEMENT SUR MESURE
+========================================= */
+
+.service-detail-section {
+    padding: 85px 0;
+    background: var(--white);
+}
+
+.detail-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 50px;
+}
+
+.detail-content h2 {
+    color: var(--dark);
+    font-size: 36px;
+    margin: 0 0 20px;
+}
+
+.detail-content p {
+    color: var(--text);
+    font-size: 16px;
+    line-height: 1.9;
+    margin-bottom: 18px;
+}
+
+.detail-content .services-btn {
+    margin-top: 10px;
+}
+
+.detail-image {
+    width: 100%;
+    height: 380px;
+    overflow: hidden;
+    border-radius: 18px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.12);
+}
+
+.detail-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    transition: transform 0.5s ease;
+}
+
+.detail-image:hover img {
+    transform: scale(1.05);
+}
+
+/* =========================================
+   POURQUOI NOUS CHOISIR
+========================================= */
+
+.why-services {
+    padding: 80px 0;
+    background: var(--light);
+}
+
+.why-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.why-card {
+    background: var(--white);
+    text-align: center;
+    padding: 35px 25px;
+    border-radius: 15px;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.05);
+    transition: 0.3s ease;
+}
+
+.why-card:hover {
+    transform: translateY(-7px);
+}
+
+.why-card i {
+    font-size: 45px;
+    color: var(--orange);
+    margin-bottom: 15px;
+}
+
+.why-card h3 {
+    font-size: 19px;
+    color: var(--dark);
+    margin: 10px 0;
+}
+
+.why-card p {
+    color: var(--text);
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+/* =========================================
+   CONTACT
+========================================= */
+
+.services-contact {
+    padding: 75px 20px;
+    text-align: center;
+    background: var(--gradient);
+    color: var(--white);
+}
+
+.services-contact h2 {
+    font-size: 32px;
+    margin: 0 0 15px;
+}
+
+.services-contact p {
+    max-width: 750px;
+    margin: 0 auto 25px;
+    line-height: 1.8;
+    color: rgba(255, 255, 255, 0.95);
+}
+
+.services-contact .services-btn {
+    background: var(--white);
+    color: var(--blue);
+}
+
+/* =========================================
+   RESPONSIVE TABLETTE
+========================================= */
+
+@media (max-width: 900px) {
+
+    .services-grid {
+        grid-template-columns: repeat(2, 1fr);
     }
 
-    .pro-left h1, .obje-width h1 {
-        font-size: 2rem;
+    .detail-grid {
+        gap: 30px;
     }
 
-    .pro-left h2, .obje-width h2 {
-        font-size: 1.5rem;
+    .detail-content h2 {
+        font-size: 30px;
     }
 
-    .pro-left ul li, .obje-width ul li {
-        font-size: 1rem;
+    .why-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+/* =========================================
+   RESPONSIVE MOBILE
+========================================= */
+
+@media (max-width: 600px) {
+
+    .services-hero {
+        min-height: 470px;
+        background-position: center;
+    }
+
+    .services-hero-content {
+        padding: 55px 20px;
+    }
+
+    .services-hero h1 {
+        font-size: 36px;
+    }
+
+    .services-hero p {
+        font-size: 15px;
+    }
+
+    .services-intro,
+    .services-list-section,
+    .service-detail-section,
+    .why-services {
+        padding: 55px 0;
+    }
+
+    .services-intro h2,
+    .section-heading h2 {
+        font-size: 25px;
+    }
+
+    .services-grid,
+    .detail-grid,
+    .why-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .service-card {
+        padding: 25px 20px;
+    }
+
+    .detail-image {
+        height: 260px;
+    }
+
+    .detail-content h2 {
+        font-size: 27px;
+    }
+
+    .services-contact h2 {
+        font-size: 25px;
+    }
+}
+
+/* =========================================
+   ACCESSIBILITÉ
+========================================= */
+
+@media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+        scroll-behavior: auto !important;
+        transition-duration: 0.01ms !important;
+        animation-duration: 0.01ms !important;
     }
 }
