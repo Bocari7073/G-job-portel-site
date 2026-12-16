@@ -1,150 +1,592 @@
+
 <!DOCTYPE html>
-<html lang="en">
+<html lang="fr">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <!-- ------------ Boxicons Icons link -------  -->
+
+    <!-- Boxicons -->
     <link
-      rel="stylesheet"
-      href="https://unpkg.com/boxicons@latest/css/boxicons.min.css"
+        rel="stylesheet"
+        href="https://unpkg.com/boxicons@latest/css/boxicons.min.css"
     />
 
-    <!-- ---------- Favicon ---------  -->
-    <link rel="shortcut icon" href="./images/favicon.ico" type="image/x-icon" />
-    <!-- ---------- Custom CSS ---------  -->
-    <link rel="stylesheet" href="./assets/css/style.css" />
-    <link rel="stylesheet" href="./assets/css/formation.css" />
-    <title>À propos - DRHCOM</title>
+    <!-- Favicon -->
+    <link rel="shortcut icon" href="./images/favicon.ico" type="image/x-icon">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="./assets/css/style.css">
+    <link rel="stylesheet" href="./assets/css/formation.css">
+
+    <title>Nos Formations - Dynamic RHCOM</title>
 </head>
-<body>
-     <!-- Header  Section-->
 
+<body class="formation-page">
+
+    <!-- HEADER -->
     <header>
-      <div id="navbar" class="objs-width">
-        <a href="index.html">
-          <img src="images/logo.png" class="logo" alt="" />
-        </a>
+        <div id="navbar" class="objs-width">
 
-        <ul id="menu">
-          <li><a href="index.html">Accueil</a></li>
-          <li><a href="about.html">À propos</a></li>
-          <li><a href="formation.html">Nos Formations</a></li>
-          <li><a href="jobs.html">Nos Offres d'emploi</a></li>
-          <li><a href="services.html">Services</a></li>
-          <li><a href="contact.html">Contact</a></li>
-          <button id="w-btn">Rejoindre</button>
-        </ul>
-        <i id="bar" class="bx bx-menu"></i>
-      </div>
+            <a href="index.html">
+                <img src="images/logo.png" class="logo" alt="Logo Dynamic RHCOM">
+            </a>
+
+            <ul id="menu">
+                <li><a href="index.html">Accueil</a></li>
+                <li><a href="about.html">À propos</a></li>
+                <li><a href="formation.html">Nos Formations</a></li>
+                <li><a href="jobs.html">Nos Offres d'emploi</a></li>
+                <li><a href="services.html">Services</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <button id="w-btn">Rejoindre</button>
+            </ul>
+
+            <i id="bar" class="bx bx-menu"></i>
+        </div>
     </header>
 
-    <section id="main-image">
-            <div class="wrapper">
-                <h2><span><strong>Nos Formations</strong></span><br>Chez DRHCOM, nous proposons une variété de formations pour aider les professionnels</h2>
-                <a href="about.html" class="button-1">En savoir plus</a>
+
+    <!-- BANNIÈRE PRINCIPALE -->
+    <section class="formation-hero">
+
+        <div class="formation-hero-overlay"></div>
+
+        <div class="formation-hero-content">
+
+            <span class="formation-label">DYNAMIC RHCOM</span>
+
+            <h1>Nos Formations Professionnelles</h1>
+
+            <p class="formation-hero-description">
+                Développez vos compétences, renforcez votre expertise
+                et préparez-vous aux défis du monde professionnel.
+            </p>
+
+            <p class="formation-hero-text">
+                Chez Dynamic RHCOM, nous proposons des formations adaptées
+                aux besoins des entreprises, des professionnels et des
+                personnes souhaitant améliorer leurs compétences.
+            </p>
+
+            <a href="#formation-list" class="formation-button">
+                Découvrir nos formations
+                <i class="bx bx-right-arrow-alt"></i>
+            </a>
+
+        </div>
+    </section>
+
+
+    <!-- INTRODUCTION -->
+    <section class="formation-intro">
+
+        <div class="formation-section-heading">
+            <span>Notre expertise</span>
+
+            <h2>Développez votre potentiel professionnel</h2>
+
+            <p>
+                Nos programmes de formation sont conçus pour accompagner
+                les professionnels et les organisations dans le développement
+                de leurs compétences et l'amélioration de leurs performances.
+            </p>
+        </div>
+
+        <div class="formation-stats">
+
+            <div class="formation-stat">
+                <i class="bx bx-book-open"></i>
+                <h3>14</h3>
+                <p>Domaines de formation présentés</p>
             </div>
-        </section>
 
-     <!-- formation Section -->
-      <section class="for" id="home">
-        <div class="container">
-          <h2>Nos Formations en Détail</h2>
-          <p>Nous offrons des formations dans les domaines suivants :</p>
-          <ul>
-            <li><strong>Recrutement et Sélection :</strong> Apprenez les meilleures pratiques pour attirer, évaluer et sélectionner les meilleurs talents.</li>
-            <li><strong>Gestion des Ressources Humaines :</strong> Découvrez comment gérer efficacement les ressources humaines pour améliorer la performance de votre entreprise.</li>
-            <li><strong>Développement des Compétences :</strong> Acquérez des compétences clés pour le développement professionnel et personnel.</li>
-            <li><strong>Leadership et Management :</strong> Développez vos compétences en leadership pour inspirer et motiver votre équipe.</li>
-            <li><strong>Communication Interpersonnelle :</strong> Améliorez vos compétences en communication pour renforcer les relations professionnelles.</li>
-            <li><strong>Gestion du Temps et de la Productivité :</strong> Apprenez à gérer votre temps efficacement pour maximiser votre productivité.</li>
-            <li><strong>Formation sur les Outils de Recrutement :</strong> Maîtrisez les outils technologiques utilisés dans le recrutement moderne.</li>
-            <li><strong>Formation sur la Diversité et l'Inclusion :</strong> Apprenez à créer un environnement de travail inclusif et diversifié.</li>
-            <li><strong>Formation sur la Marque Employeur :</strong> Découvrez comment construire et promouvoir une marque employeur forte pour attirer les meilleurs talents.</li>
-            <li><strong>Formation sur la Rémunération et les Avantages Sociaux :</strong> Apprenez à concevoir des packages de rémunération compétitifs pour attirer et retenir les talents.</li>
-            <li><strong>Formation sur la Gestion des Conflits :</strong> Apprenez à gérer les conflits de manière constructive pour maintenir un environnement de travail harmonieux.</li>
-          </ul>
+            <div class="formation-stat">
+                <i class="bx bx-user-check"></i>
+                <h3>Professionnels</h3>
+                <p>Accompagnement adapté aux apprenants</p>
+            </div>
+
+            <div class="formation-stat">
+                <i class="bx bx-target-lock"></i>
+                <h3>Pratique</h3>
+                <p>Développement des compétences</p>
+            </div>
+
+        </div>
+    </section>
+
+
+    <!-- LISTE DES FORMATIONS -->
+    <section class="formation-list-section" id="formation-list">
+
+        <div class="formation-section-heading">
+            <span>Nos programmes</span>
+
+            <h2>Nos Formations en Détail</h2>
+
+            <p>
+                Découvrez nos différents domaines de formation
+                et choisissez les compétences que vous souhaitez développer.
+            </p>
         </div>
 
-        <div class="container">
-          <h2>Pourquoi choisir DRHCOM ?</h2>
-          <p>DRHCOM se distingue par son engagement envers l'excellence et la satisfaction de ses clients. Nous utilisons des méthodes de recrutement innovantes et des outils technologiques avancés pour garantir des résultats rapides et efficaces. Notre équipe est composée de professionnels expérimentés qui comprennent les défis du marché du travail et qui sont dédiés à trouver les meilleurs talents pour nos clients. En choisissant DRHCOM, vous bénéficiez d'un service de recrutement de qualité supérieure qui vous aidera à atteindre vos objectifs commerciaux.</p>
-        </div>
-        
-      </section>
-     
- <!-- Footer  Section-->
 
-   <footer class="footer">
-  <div class="obj-width">
-    
-    <div class="top">
-      <div>
-        <img src="images/logo.png" class="logo" alt="Logo DRHCOM" />
+        <div class="formation-grid">
+
+            <!-- Formation 1 -->
+            <article class="formation-card">
+                <div class="formation-card-icon">
+                    <i class="bx bx-search-alt"></i>
+                </div>
+
+                <h3>Recrutement et Sélection</h3>
+
+                <p>
+                    Apprenez les meilleures pratiques pour attirer,
+                    évaluer et sélectionner les meilleurs talents.
+                </p>
+            </article>
+
+
+            <!-- Formation 2 -->
+            <article class="formation-card">
+                <div class="formation-card-icon">
+                    <i class="bx bx-group"></i>
+                </div>
+
+                <h3>Gestion des Ressources Humaines</h3>
+
+                <p>
+                    Découvrez comment gérer efficacement les ressources
+                    humaines pour améliorer la performance de votre entreprise.
+                </p>
+            </article>
+
+
+            <!-- Formation 3 -->
+            <article class="formation-card">
+                <div class="formation-card-icon">
+                    <i class="bx bx-trending-up"></i>
+                </div>
+
+                <h3>Développement des Compétences</h3>
+
+                <p>
+                    Acquérez des compétences clés pour votre développement
+                    professionnel et personnel.
+                </p>
+            </article>
+
+
+            <!-- Formation 4 -->
+            <article class="formation-card">
+                <div class="formation-card-icon">
+                    <i class="bx bx-user-voice"></i>
+                </div>
+
+                <h3>Leadership et Management</h3>
+
+                <p>
+                    Développez vos compétences en leadership pour inspirer,
+                    encadrer et motiver votre équipe.
+                </p>
+            </article>
+
+
+            <!-- Formation 5 -->
+            <article class="formation-card">
+                <div class="formation-card-icon">
+                    <i class="bx bx-conversation"></i>
+                </div>
+
+                <h3>Communication Interpersonnelle</h3>
+
+                <p>
+                    Améliorez vos compétences en communication pour
+                    renforcer vos relations professionnelles.
+                </p>
+            </article>
+
+
+            <!-- Formation 6 -->
+            <article class="formation-card">
+                <div class="formation-card-icon">
+                    <i class="bx bx-time-five"></i>
+                </div>
+
+                <h3>Gestion du Temps et Productivité</h3>
+
+                <p>
+                    Apprenez à organiser votre temps efficacement
+                    pour améliorer votre productivité.
+                </p>
+            </article>
+
+
+            <!-- Formation 7 -->
+            <article class="formation-card">
+                <div class="formation-card-icon">
+                    <i class="bx bx-laptop"></i>
+                </div>
+
+                <h3>Outils de Recrutement</h3>
+
+                <p>
+                    Maîtrisez les outils technologiques utilisés
+                    dans les processus modernes de recrutement.
+                </p>
+            </article>
+
+
+            <!-- Formation 8 -->
+            <article class="formation-card">
+                <div class="formation-card-icon">
+                    <i class="bx bx-world"></i>
+                </div>
+
+                <h3>Diversité et Inclusion</h3>
+
+                <p>
+                    Apprenez à favoriser un environnement de travail
+                    inclusif, respectueux et diversifié.
+                </p>
+            </article>
+
+
+            <!-- Formation 9 -->
+            <article class="formation-card">
+                <div class="formation-card-icon">
+                    <i class="bx bx-award"></i>
+                </div>
+
+                <h3>Marque Employeur</h3>
+
+                <p>
+                    Découvrez comment construire et promouvoir une marque
+                    employeur forte pour attirer les meilleurs talents.
+                </p>
+            </article>
+
+
+            <!-- Formation 10 -->
+            <article class="formation-card">
+                <div class="formation-card-icon">
+                    <i class="bx bx-money"></i>
+                </div>
+
+                <h3>Rémunération et Avantages Sociaux</h3>
+
+                <p>
+                    Apprenez à concevoir des systèmes de rémunération
+                    compétitifs pour attirer et fidéliser les talents.
+                </p>
+            </article>
+
+
+            <!-- Formation 11 -->
+            <article class="formation-card">
+                <div class="formation-card-icon">
+                    <i class="bx bx-shield-quarter"></i>
+                </div>
+
+                <h3>Gestion des Conflits</h3>
+
+                <p>
+                    Apprenez à gérer les conflits de manière constructive
+                    afin de maintenir un environnement professionnel harmonieux.
+                </p>
+            </article>
+
+
+            <!-- Formation 12 -->
+            <article class="formation-card">
+                <div class="formation-card-icon">
+                    <i class="bx bx-file"></i>
+                </div>
+
+                <h3>Gestion Administrative du Personnel</h3>
+
+                <p>
+                    Découvrez les meilleures pratiques pour gérer les dossiers,
+                    les documents et les procédures administratives du personnel.
+                </p>
+            </article>
+
+
+            <!-- Formation 13 -->
+            <article class="formation-card">
+                <div class="formation-card-icon">
+                    <i class="bx bx-bar-chart-alt-2"></i>
+                </div>
+
+                <h3>Gestion Axée sur les Résultats</h3>
+
+                <p>
+                    Apprenez à mettre en place des systèmes de gestion axés
+                    sur les résultats pour améliorer les performances.
+                </p>
+            </article>
+
+
+            <!-- Formation 14 -->
+            <article class="formation-card">
+                <div class="formation-card-icon">
+                    <i class="bx bx-calculator"></i>
+                </div>
+
+                <h3>Comptabilité et Fiscalité</h3>
+
+                <p>
+                    Acquérez des compétences en comptabilité et fiscalité
+                    pour mieux gérer les finances de votre entreprise.
+                </p>
+            </article>
+
+        </div>
+    </section>
+
+
+    <!-- POURQUOI NOUS CHOISIR -->
+    <section class="formation-why">
+
+        <div class="formation-why-content">
+
+            <div class="formation-why-image">
+                <img src="./images/main-image.jpg" alt="Formation professionnelle">
+            </div>
+
+            <div class="formation-why-text">
+
+                <span>Pourquoi nous choisir ?</span>
+
+                <h2>Pourquoi choisir Dynamic RHCOM ?</h2>
+
+                <p>
+                    Dynamic RHCOM se distingue par son engagement envers
+                    l'excellence et la satisfaction de ses clients.
+                    Nous accompagnons les entreprises et les professionnels
+                    dans le développement de leurs compétences.
+                </p>
+
+                <p>
+                    Notre équipe comprend les défis du marché du travail
+                    et propose un accompagnement adapté aux besoins
+                    des organisations et des apprenants.
+                </p>
+
+                <ul>
+                    <li>
+                        <i class="bx bx-check-circle"></i>
+                        Des formations adaptées aux besoins professionnels.
+                    </li>
+
+                    <li>
+                        <i class="bx bx-check-circle"></i>
+                        Un accompagnement personnalisé.
+                    </li>
+
+                    <li>
+                        <i class="bx bx-check-circle"></i>
+                        Le développement des compétences pratiques.
+                    </li>
+
+                    <li>
+                        <i class="bx bx-check-circle"></i>
+                        Une approche orientée vers la performance.
+                    </li>
+                </ul>
+
+            </div>
+        </div>
+    </section>
+
+
+    <!-- APPEL À L'ACTION -->
+    <section class="formation-contact">
+
+        <div class="formation-contact-content">
+
+            <h2>Prêt à développer vos compétences ?</h2>
+
+            <p>
+                Contactez Dynamic RHCOM pour obtenir plus d'informations
+                sur nos formations professionnelles.
+            </p>
+
+            <a href="contact.html" class="formation-button">
+                Nous contacter
+                <i class="bx bx-right-arrow-alt"></i>
+            </a>
+
+        </div>
+    </section>
+
+<!-- ==================== PIED DE PAGE ==================== -->
+<footer class="footer">
+
+  <div class="footer-container">
+
+    <!-- PARTIE SUPÉRIEURE -->
+    <div class="footer-top">
+
+      <!-- Présentation du cabinet -->
+      <div class="footer-brand">
+        <a href="index.html">
+          <img src="images/logo.png" class="footer-logo" alt="Logo Dynamic RHCOM">
+        </a>
+
         <p>
-          DRHCOM est un cabinet spécialisé en Ressources Humaines, 
-          offrant des services de recrutement, de formation et 
-          d’accompagnement professionnel pour les entreprises et les particuliers.
+          Dynamic RHCOM est un cabinet spécialisé dans le conseil en
+          ressources humaines, le recrutement, l’externalisation des
+          services, le travail temporaire (intérim), la formation
+          professionnelle et la communication.
+
+          Implanté à Bamako, dans la Commune V, au quartier
+          Baco-Djicoroni Golf, à proximité de Bara-Musso, dans
+          l’immeuble Basekou Berthé, le cabinet est fondé et dirigé
+          par son Directeur Général, M. Moussa Diarra.
         </p>
       </div>
 
-      <!-- Réseaux sociaux (inchangés) -->
-      <div>
-        <a href="https://www.facebook.com/profile.php?id=61586330245431" target="_blank" rel="noopener noreferrer"><i class="bx bxl-facebook-square"></i></a>
-        <a href="https://www.instagram.com/DRHCOM" target="_blank" rel="noopener noreferrer"><i class="bx bxl-instagram-alt"></i></a>
-        <a href="https://www.linkedin.com/in/cabinet-drhcom-3505a121a" target="_blank" rel="noopener noreferrer"><i class="bx bxl-linkedin-square"></i></a>
-        <a href="https://x.com/MoussaD12239090" target="_blank" rel="noopener noreferrer"><i class="bx bxl-twitter"></i></a>
-        <a href="https://www.youtube.com/@Drhcom888" target="_blank" rel="noopener noreferrer"><i class="bx bxl-youtube"></i></a>
-        <a href="https://vm.tiktok.com/ZMHog4PwqbEUM-KmJDs/" target="_blank" rel="noopener noreferrer"><i class="bx bxl-tiktok"></i></a>
-        <a href="https://wa.me/22376907396" target="_blank" rel="noopener noreferrer"><i class="bx bxl-whatsapp"></i></a>
+      <!-- Drapeau du Mali -->
+      <div class="footer-country">
+        <img src="images/mali.png" alt="Drapeau du Mali">
+        <span>Fiers de contribuer au développement des talents au Mali.</span>
       </div>
+
+      <!-- Réseaux sociaux -->
+      <div class="footer-social">
+        <h3>Suivez-nous</h3>
+
+        <div class="footer-social-links">
+          <a href="https://www.facebook.com/profile.php?id=61586330245431"
+             target="_blank" rel="noopener noreferrer" aria-label="Facebook">
+            <i class="bx bxl-facebook-square"></i>
+          </a>
+
+          <a href="https://www.instagram.com/DRHCOM"
+             target="_blank" rel="noopener noreferrer" aria-label="Instagram">
+            <i class="bx bxl-instagram-alt"></i>
+          </a>
+
+          <a href="https://www.linkedin.com/in/cabinet-drhcom-3505a121a"
+             target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
+            <i class="bx bxl-linkedin-square"></i>
+          </a>
+
+          <a href="https://x.com/MoussaD12239090"
+             target="_blank" rel="noopener noreferrer" aria-label="X">
+            <i class="bx bxl-twitter"></i>
+          </a>
+
+          <a href="https://www.youtube.com/@Drhcom888"
+             target="_blank" rel="noopener noreferrer" aria-label="YouTube">
+            <i class="bx bxl-youtube"></i>
+          </a>
+
+          <a href="https://vm.tiktok.com/ZMHog4PwqbEUM-KmJDs/"
+             target="_blank" rel="noopener noreferrer" aria-label="TikTok">
+            <i class="bx bxl-tiktok"></i>
+          </a>
+
+          <a href="https://wa.me/22376907396"
+             target="_blank" rel="noopener noreferrer" aria-label="WhatsApp">
+            <i class="bx bxl-whatsapp"></i>
+          </a>
+        </div>
+      </div>
+
     </div>
 
-    <div class="bottom">
+    <!-- SÉPARATEUR -->
+    <div class="footer-divider"></div>
 
-      <div>
+    <!-- PARTIE INFÉRIEURE : LIENS -->
+    <div class="footer-links">
+
+      <!-- Services -->
+      <div class="footer-column">
         <h3>Nos Services</h3>
-        <a href="jobs.html">Recrutement & Sélection</a>
-        <a href="#container">Formation Professionnelle</a>
-        <a href="#">Conseil RH</a>
-        <a href="#">Coaching & Développement</a>
+        <ul>
+          <li><a href="services.html">Recrutement &amp; Sélection</a></li>
+          <li><a href="formation.html">Formation Professionnelle</a></li>
+          <li><a href="services.html">Conseil RH</a></li>
+          <li><a href="services.html">Coaching &amp; Développement</a></li>
+          <li><a href="services.html">Communication IT</a></li>
+        </ul>
       </div>
 
-      <div>
-        <h3>Formations</h3>
-        <a href="#">Leadership & Management</a>
-        <a href="#">Communication Professionnelle</a>
-        <a href="#">Gestion du Temps</a>
-        <a href="#">Développement Personnel</a>
+      <!-- Formations -->
+      <div class="footer-column">
+        <h3>Nos Formations</h3>
+        <ul>
+          <li><a href="formation.html">Leadership &amp; Management</a></li>
+          <li><a href="formation.html">Communication Professionnelle</a></li>
+          <li><a href="formation.html">Gestion du Temps</a></li>
+          <li><a href="formation.html">Développement Personnel</a></li>
+        </ul>
       </div>
 
-      <div>
-        <h3>Contact</h3>
-        <a href="contact.html">Tel: 66373177 / 76907396</a>
-        <a href="contact.html">Email : dynamicrhcom@yahoo.com</a>
-        <a href="#iframe">Adresse : Bamako, Mali</a>
-        <a href="#">Disponible : Lundi - Vendredi de 8h à 17h</a>
+      <!-- Contact -->
+      <div class="footer-column">
+        <h3>Nous contacter</h3>
+        <ul>
+          <li>
+            <i class="bx bx-phone"></i>
+            <a href="tel:+22392920988">+223 92 92 09 88 / +223 76 90 73 96</a>
+          </li>
+          <li>
+            <i class="bx bx-envelope"></i>
+            <a href="mailto:dynamicrhcom@yahoo.com">dynamicrhcom@yahoo.com</a>
+          </li>
+          <li>
+            <i class="bx bx-envelope"></i>
+            <a href="mailto:contact@drhcom.ml">contact@drhcom.ml</a>
+          </li>
+          <li>
+            <i class="bx bx-map"></i>
+            <a href="contact.html">Bamako, Mali</a>
+          </li>
+          <li>
+            <i class="bx bx-time"></i>
+            <span>Lundi - Vendredi : 8h à 17h</span>
+          </li>
+        </ul>
       </div>
 
-      <div>
+      <!-- Informations -->
+      <div class="footer-column">
         <h3>Informations</h3>
-        <a href="about.html">À propos de nous</a>
-        <a href="#">Politique de confidentialité</a>
-        <a href="#">Conditions d'utilisation</a>
-        <a href="#">Mentions légales</a>
+        <ul>
+          <li><a href="about.html">À propos de nous</a></li>
+          <li><a href="contact.html">Nous contacter</a></li>
+          <li><a href="contact.html">Informations légales</a></li>
+        </ul>
       </div>
 
     </div>
+
   </div>
 
-  <p class="droit">© 2026 DRHCOM - Tous droits réservés</p>
+  <!-- COPYRIGHT -->
+  <div class="footer-bottom">
+    <p>
+      © 2026 <strong>Dynamic RHCOM</strong> - Tous droits réservés.
+    </p>
+    <p>Conçu avec professionnalisme au Mali.</p>
+  </div>
+
 </footer>
 
-    <div class="backtotop" id="gotop">
-      <a href="#"><i class="bx bx-chevron-up"></i></a>
-    </div>
+  <!-- RETOUR EN HAUT -->
+  <div class="backtotop" id="gotop">
+    <a href="#" aria-label="Retour en haut"><i class="bx bx-chevron-up"></i></a>
+  </div>
 
-    <!-- ------------------- Custom JS ---------------------  -->
+
+    <!-- JAVASCRIPT -->
     <script src="./assets/js/toggle.js"></script>
     <script src="./assets/js/script.js"></script>
+
 </body>
 </html>
