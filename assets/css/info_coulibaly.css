@@ -1,0 +1,622 @@
+
+/* =========================================
+   CV SOULEYMANE COULIBALY
+   DYNAMIC RHCOM
+========================================= */
+
+.souleymane-page {
+  background: #ffffff;
+  color: #172033;
+  overflow-x: hidden;
+}
+
+
+/* =========================================
+   HERO SECTION
+========================================= */
+
+.souleymane-page .souleymane-hero {
+  position: relative;
+  min-height: 420px;
+  margin-top: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 75px 8%;
+
+  background:
+    linear-gradient(
+      110deg,
+      rgba(3, 20, 75, 0.95),
+      rgba(4, 41, 252, 0.76)
+    ),
+    url("../../images/main-image.jpg") center/cover no-repeat;
+}
+
+.souleymane-page .souleymane-hero-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    90deg,
+    rgba(2, 18, 65, 0.3),
+    transparent
+  );
+}
+
+.souleymane-page .souleymane-hero-content {
+  position: relative;
+  z-index: 1;
+  width: 100%;
+  max-width: 900px;
+  text-align: center;
+  color: #ffffff;
+}
+
+.souleymane-page .souleymane-hero-label {
+  display: inline-block;
+  margin-bottom: 18px;
+  color: #ff9b32;
+  font-size: 14px;
+  font-weight: 800;
+  letter-spacing: 2px;
+}
+
+.souleymane-page .souleymane-hero-content h1 {
+  margin-bottom: 12px;
+  color: #ffffff;
+  font-size: clamp(32px, 5vw, 53px);
+  font-weight: 800;
+  line-height: 1.2;
+}
+
+.souleymane-page .souleymane-hero-content h2 {
+  margin-bottom: 18px;
+  color: #ffb15c;
+  font-size: clamp(18px, 3vw, 25px);
+  font-weight: 600;
+}
+
+.souleymane-page .souleymane-hero-content p {
+  max-width: 650px;
+  margin: 0 auto 28px;
+  color: #edf2ff;
+  font-size: 16px;
+  line-height: 1.8;
+}
+
+.souleymane-page .souleymane-hero-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  padding: 14px 27px;
+  border-radius: 7px;
+  background: #ff7f00;
+  color: #ffffff;
+  text-decoration: none;
+  font-size: 15px;
+  font-weight: 700;
+  transition: 0.3s ease;
+}
+
+.souleymane-page .souleymane-hero-btn:hover {
+  background: #ffffff;
+  color: #0429fc;
+  transform: translateY(-3px);
+}
+
+
+/* =========================================
+   CV CONTAINER
+========================================= */
+
+.souleymane-page .souleymane-cv-container {
+  width: 100%;
+  padding: 70px 7%;
+  background: #f4f7ff;
+  scroll-margin-top: 30px;
+}
+
+
+/* =========================================
+   SECTION HEADINGS
+========================================= */
+
+.souleymane-page .souleymane-section-heading {
+  max-width: 750px;
+  margin: 0 auto 35px;
+  text-align: center;
+}
+
+.souleymane-page .souleymane-label {
+  display: inline-block;
+  margin-bottom: 13px;
+  color: #ff7f00;
+  font-size: 13px;
+  font-weight: 800;
+  letter-spacing: 2px;
+}
+
+.souleymane-page .souleymane-section-heading h2 {
+  color: #142d59;
+  font-size: clamp(26px, 4vw, 35px);
+  font-weight: 800;
+  line-height: 1.3;
+}
+
+
+/* =========================================
+   PROFILE SECTION
+========================================= */
+
+.souleymane-page .souleymane-profile-section {
+  max-width: 1100px;
+  margin: 0 auto 65px;
+}
+
+.souleymane-page .souleymane-profile-card {
+  display: flex;
+  align-items: flex-start;
+  gap: 25px;
+  padding: 35px;
+  background: #ffffff;
+  border: 1px solid #e7ecf5;
+  border-radius: 13px;
+  box-shadow: 0 8px 25px rgba(25, 50, 90, 0.06);
+  transition: 0.3s ease;
+}
+
+.souleymane-page .souleymane-profile-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 15px 35px rgba(25, 50, 90, 0.1);
+}
+
+.souleymane-page .souleymane-profile-icon {
+  display: flex;
+  flex-shrink: 0;
+  align-items: center;
+  justify-content: center;
+  width: 70px;
+  height: 70px;
+  border-radius: 13px;
+  background: #edf2ff;
+  color: #0429fc;
+}
+
+.souleymane-page .souleymane-profile-icon i {
+  font-size: 35px;
+}
+
+.souleymane-page .souleymane-profile-card h3 {
+  margin-bottom: 13px;
+  color: #142d59;
+  font-size: 21px;
+  font-weight: 800;
+}
+
+.souleymane-page .souleymane-profile-card p {
+  color: #667085;
+  font-size: 15px;
+  line-height: 1.9;
+}
+
+
+/* =========================================
+   DETAILS GRID
+========================================= */
+
+.souleymane-page .souleymane-details-section {
+  max-width: 1100px;
+  margin: auto;
+}
+
+.souleymane-page .souleymane-details-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 25px;
+}
+
+.souleymane-page .souleymane-card {
+  min-width: 0;
+  padding: 28px;
+  background: #ffffff;
+  border: 1px solid #e7ecf5;
+  border-radius: 13px;
+  box-shadow: 0 8px 25px rgba(25, 50, 90, 0.05);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.souleymane-page .souleymane-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 15px 35px rgba(25, 50, 90, 0.11);
+}
+
+.souleymane-page .souleymane-card-wide {
+  grid-column: span 2;
+}
+
+.souleymane-page .souleymane-card-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 55px;
+  height: 55px;
+  margin-bottom: 20px;
+  border-radius: 11px;
+  background: #edf2ff;
+  color: #0429fc;
+}
+
+.souleymane-page .souleymane-card-icon i {
+  font-size: 28px;
+}
+
+.souleymane-page .souleymane-card h3 {
+  margin-bottom: 22px;
+  color: #142d59;
+  font-size: 20px;
+  font-weight: 800;
+}
+
+
+/* =========================================
+   CONTACT INFORMATION
+========================================= */
+
+.souleymane-page .souleymane-info-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 13px;
+  padding: 13px 0;
+  border-bottom: 1px solid #edf0f5;
+}
+
+.souleymane-page .souleymane-info-item:last-child {
+  border-bottom: none;
+}
+
+.souleymane-page .souleymane-info-item > i {
+  flex-shrink: 0;
+  margin-top: 3px;
+  color: #ff7f00;
+  font-size: 21px;
+}
+
+.souleymane-page .souleymane-info-item div {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  min-width: 0;
+}
+
+.souleymane-page .souleymane-info-item span {
+  color: #8993a5;
+  font-size: 13px;
+}
+
+.souleymane-page .souleymane-info-item strong {
+  color: #263b5d;
+  font-size: 14px;
+  font-weight: 700;
+  overflow-wrap: anywhere;
+}
+
+
+/* =========================================
+   LISTS
+========================================= */
+
+.souleymane-page .souleymane-list {
+  display: flex;
+  flex-direction: column;
+  gap: 17px;
+  padding: 0;
+  margin: 0;
+  list-style: none;
+}
+
+.souleymane-page .souleymane-list li {
+  display: flex;
+  align-items: flex-start;
+  gap: 11px;
+  color: #667085;
+  font-size: 15px;
+  line-height: 1.7;
+}
+
+.souleymane-page .souleymane-list li i {
+  flex-shrink: 0;
+  margin-top: 3px;
+  color: #ff7f00;
+  font-size: 20px;
+}
+
+
+/* =========================================
+   LANGUAGES
+========================================= */
+
+.souleymane-page .souleymane-language-item {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+  padding: 15px 0;
+  border-bottom: 1px solid #edf0f5;
+}
+
+.souleymane-page .souleymane-language-item:last-child {
+  border-bottom: none;
+}
+
+.souleymane-page .souleymane-language-item span {
+  color: #142d59;
+  font-size: 15px;
+  font-weight: 800;
+}
+
+.souleymane-page .souleymane-language-item strong {
+  color: #667085;
+  font-size: 14px;
+  font-weight: 500;
+}
+
+
+/* =========================================
+   EDUCATION TIMELINE
+========================================= */
+
+.souleymane-page .souleymane-timeline {
+  padding-left: 20px;
+  border-left: 3px solid #0429fc;
+}
+
+.souleymane-page .souleymane-timeline-item {
+  position: relative;
+  padding: 5px 0 5px 15px;
+}
+
+.souleymane-page .souleymane-timeline-item::before {
+  position: absolute;
+  top: 9px;
+  left: -27px;
+  width: 12px;
+  height: 12px;
+  border: 3px solid #ffffff;
+  border-radius: 50%;
+  background: #ff7f00;
+  content: "";
+}
+
+.souleymane-page .souleymane-timeline-date {
+  display: inline-block;
+  margin-bottom: 12px;
+  color: #ff7f00;
+  font-size: 13px;
+  font-weight: 800;
+}
+
+.souleymane-page .souleymane-timeline-item h4 {
+  color: #344563;
+  font-size: 16px;
+  line-height: 1.6;
+}
+
+
+/* =========================================
+   CERTIFICATIONS AND EXPERIENCE
+========================================= */
+
+.souleymane-page .souleymane-experience-item {
+  padding: 20px;
+  border-left: 4px solid #0429fc;
+  border-radius: 7px;
+  background: #f5f7ff;
+  transition: 0.3s ease;
+}
+
+.souleymane-page .souleymane-experience-item:hover {
+  border-left-color: #ff7f00;
+  background: #fff8f0;
+}
+
+.souleymane-page .souleymane-experience-item h4 {
+  margin-bottom: 10px;
+  color: #142d59;
+  font-size: 17px;
+  font-weight: 800;
+}
+
+.souleymane-page .souleymane-experience-item p {
+  color: #667085;
+  font-size: 14px;
+  line-height: 1.8;
+}
+
+.souleymane-page .souleymane-experience-date {
+  display: inline-block;
+  margin-bottom: 12px;
+  color: #ff7f00;
+  font-size: 14px;
+  font-weight: 800;
+}
+
+
+/* =========================================
+   INTERESTS
+========================================= */
+
+.souleymane-page .souleymane-interests {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 15px;
+}
+
+.souleymane-page .souleymane-interests div {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  padding: 18px 12px;
+  border-radius: 8px;
+  background: #f0f4ff;
+  color: #344563;
+  font-size: 14px;
+  font-weight: 700;
+}
+
+.souleymane-page .souleymane-interests i {
+  color: #ff7f00;
+  font-size: 22px;
+}
+
+
+/* =========================================
+   CALL TO ACTION
+========================================= */
+
+.souleymane-page .souleymane-cta {
+  padding: 75px 8%;
+  background: linear-gradient(110deg, #05247e, #0429fc);
+  text-align: center;
+}
+
+.souleymane-page .souleymane-cta-content {
+  max-width: 850px;
+  margin: auto;
+}
+
+.souleymane-page .souleymane-cta-content > span {
+  color: #ffad55;
+  font-size: 13px;
+  font-weight: 800;
+  letter-spacing: 2px;
+}
+
+.souleymane-page .souleymane-cta-content h2 {
+  margin: 18px 0;
+  color: #ffffff;
+  font-size: clamp(25px, 4vw, 35px);
+  line-height: 1.4;
+}
+
+.souleymane-page .souleymane-cta-content p {
+  margin-bottom: 28px;
+  color: #e3eaff;
+  font-size: 16px;
+  line-height: 1.8;
+}
+
+.souleymane-page .souleymane-cta-content a {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  padding: 14px 27px;
+  border-radius: 7px;
+  background: #ff7f00;
+  color: #ffffff;
+  text-decoration: none;
+  font-weight: 700;
+  transition: 0.3s ease;
+}
+
+.souleymane-page .souleymane-cta-content a:hover {
+  background: #ffffff;
+  color: #0429fc;
+}
+
+
+/* =========================================
+   RESPONSIVE - TABLET
+========================================= */
+
+@media (max-width: 900px) {
+
+  .souleymane-page .souleymane-cv-container {
+    padding: 60px 5%;
+  }
+
+  .souleymane-page .souleymane-card {
+    padding: 24px;
+  }
+
+}
+
+
+/* =========================================
+   RESPONSIVE - MOBILE
+========================================= */
+
+@media (max-width: 600px) {
+
+  .souleymane-page .souleymane-hero {
+    min-height: 370px;
+    padding: 60px 6%;
+  }
+
+  .souleymane-page .souleymane-hero-content p {
+    font-size: 14px;
+  }
+
+  .souleymane-page .souleymane-cv-container {
+    padding: 50px 5%;
+  }
+
+  .souleymane-page .souleymane-profile-card {
+    flex-direction: column;
+    padding: 24px;
+    gap: 18px;
+  }
+
+  .souleymane-page .souleymane-details-grid {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+
+  .souleymane-page .souleymane-card-wide {
+    grid-column: span 1;
+  }
+
+  .souleymane-page .souleymane-card {
+    padding: 22px;
+  }
+
+  .souleymane-page .souleymane-interests {
+    grid-template-columns: 1fr;
+  }
+
+  .souleymane-page .souleymane-cta {
+    padding: 55px 6%;
+  }
+
+}
+
+
+/* =========================================
+   IMPRESSION / PDF
+========================================= */
+
+@media print {
+
+  .souleymane-page header,
+  .souleymane-page footer,
+  .souleymane-page .souleymane-hero,
+  .souleymane-page .souleymane-cta,
+  .souleymane-page .backtotop {
+    display: none !important;
+  }
+
+  .souleymane-page .souleymane-cv-container {
+    padding: 10px;
+    background: #ffffff;
+  }
+
+  .souleymane-page .souleymane-card,
+  .souleymane-page .souleymane-profile-card {
+    box-shadow: none;
+    break-inside: avoid;
+  }
+
+  .souleymane-page .souleymane-details-grid {
+    gap: 12px;
+  }
+
+}
