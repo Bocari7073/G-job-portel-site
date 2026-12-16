@@ -5,7 +5,7 @@
 
 <br/>
 
-[![Live Demo](https://img.shields.io/badge/🚀-Live%20Demo-1E90FF?style=for-the-badge&logo=firefox-browser&logoColor=white)](https://github.com/psparwez/JStack-job-portel)
+[![Live Demo](https://img.shields.io/badge/🚀-Live%20Demo-1E90FF?style=for-the-badge&logo=firefox-browser&logoColor=white)](https://github.com/Bocari7073/G-job-portel-site)
 
 
 <br />
