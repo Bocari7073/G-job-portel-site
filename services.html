@@ -1,146 +1,526 @@
+
 <!DOCTYPE html>
-<html lang="en">
+<html lang="fr">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <!-- ------------ Boxicons Icons link -------  -->
+
+    <!-- Boxicons -->
     <link
-      rel="stylesheet"
-      href="https://unpkg.com/boxicons@latest/css/boxicons.min.css"
+        rel="stylesheet"
+        href="https://unpkg.com/boxicons@latest/css/boxicons.min.css"
     />
 
-    <!-- ---------- Favicon ---------  -->
-    <link rel="shortcut icon" href="./images/favicon.ico" type="image/x-icon" />
-    <!-- ---------- Custom CSS ---------  -->
-    <link rel="stylesheet" href="./assets/css/style.css" />
-    <link rel="stylesheet" href="./assets/css/services.css" />
-    <title>Services - DRHCOM</title>
+    <!-- Favicon -->
+    <link rel="shortcut icon" href="./images/favicon.ico" type="image/x-icon">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="./assets/css/style.css">
+    <link rel="stylesheet" href="./assets/css/services.css">
+
+    <title>Nos Services - Dynamic RHCOM</title>
 </head>
+
 <body>
-     <!-- Header  Section-->
 
+    <!-- HEADER -->
     <header>
-      <div id="navbar" class="objs-width">
-        <a href="index.html">
-          <img src="images/logo.png" class="logo" alt="" />
-        </a>
+        <div id="navbar" class="objs-width">
 
-        <ul id="menu">
-          <li><a href="index.html">Accueil</a></li>
-          <li><a href="about.html">À propos</a></li>
-          <li><a href="formation.html">Nos Formations</a></li>
-          <li><a href="jobs.html">Nos Offres d'emploi</a></li>
-          <li><a href="services.html">Services</a></li>
-          <li><a href="contact.html">Contact</a></li>
-          <button id="w-btn">Rejoindre</button>
-        </ul>
-        <i id="bar" class="bx bx-menu"></i>
-      </div>
+            <a href="index.html">
+                <img src="images/logo.png" class="logo" alt="Logo Dynamic RHCOM">
+            </a>
+
+            <ul id="menu">
+                <li><a href="index.html">Accueil</a></li>
+                <li><a href="about.html">À propos</a></li>
+                <li><a href="formation.html">Nos Formations</a></li>
+                <li><a href="jobs.html">Nos Offres d'emploi</a></li>
+                <li><a href="services.html" class="active">Services</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <button id="w-btn">Rejoindre</button>
+            </ul>
+
+            <i id="bar" class="bx bx-menu"></i>
+        </div>
     </header>
 
-     <!-- services Section -->
-      <section>
-        <div class="pro-left">
-          <h1>Nos Services</h1>
-        <ul>
-            <li>Publication d'offres d'emploi</li>
-            <li>Recherche de candidats qualifiés</li>
-            <li>Évaluation des candidats</li>
-            <li>Conseils en recrutement</li>
-            <li>Assistance pour les entretiens d'embauche</li>
-            <li>Recrutement sur mesure</li>
-            <li>Formation</li>
-            <li>Management</li>
-       </ul>
-        </div>
-         <div class="obje-width">
-          <h2>Recrutement sur mesure</h2>
-          <p>Nous comprenons que chaque entreprise est unique, c'est pourquoi nous proposons des solutions de recrutement sur mesure. Que vous recherchiez des professionnels expérimentés ou des talents émergents, nous avons les ressources et l'expertise pour trouver les candidats qui correspondent parfaitement à vos besoins. Notre approche personnalisée garantit que vous obtenez les meilleurs résultats pour votre entreprise.</p>
-        </div>
-        <div class="obje-width">
-          <h2>Pourquoi choisir DRHCOM ?</h2>
-          <p>DRHCOM se distingue par son engagement envers l'excellence et la satisfaction de ses clients. Nous utilisons des méthodes de recrutement innovantes et des outils technologiques avancés pour garantir des résultats rapides et efficaces. Notre équipe est composée de professionnels expérimentés qui comprennent les défis du marché du travail et qui sont dédiés à trouver les meilleurs talents pour nos clients. En choisissant DRHCOM, vous bénéficiez d'un service de recrutement de qualité supérieure qui vous aidera à atteindre vos objectifs commerciaux.</p> 
-        </div>
-        <div class="obje-width">
-          <h2>Contactez-nous</h2>
-          <p>Si vous êtes une entreprise à la recherche de talents exceptionnels ou un candidat à la recherche d'opportunités de carrière passionnantes, n'hésitez pas à nous contacter. Notre équipe est prête à vous aider à trouver la solution de recrutement qui correspond le mieux à vos besoins. Rejoignez DRHCOM aujourd'hui et découvrez comment nous pouvons vous aider à réussir dans le monde du travail.</p>
+
+    <!-- BANNIÈRE PRINCIPALE -->
+    <section class="services-hero">
+
+        <div class="services-hero-overlay"></div>
+
+        <div class="services-hero-content">
+
+            <span class="hero-label">DYNAMIC RHCOM</span>
+
+            <h1>Nos Services</h1>
+
+            <p>
+                Des solutions professionnelles adaptées à vos besoins
+                en ressources humaines, recrutement, formation et
+                accompagnement des entreprises.
+            </p>
+
+            <a href="#liste-services" class="services-btn">
+                Découvrir nos services
+            </a>
+
         </div>
 
-      </section>
-     
-  <!-- Footer  Section-->
+    </section>
 
-   <footer class="footer">
-  <div class="obj-width">
-    
-    <div class="top">
-      <div>
-        <img src="images/logo.png" class="logo" alt="Logo DRHCOM" />
+
+    <!-- INTRODUCTION -->
+    <section class="services-intro">
+
+        <div class="services-container">
+
+            <span class="section-label">NOTRE EXPERTISE</span>
+
+            <h2>Des solutions pour accompagner votre réussite</h2>
+
+            <p>
+                Dynamic RHCOM accompagne les entreprises, les organisations
+                et les professionnels dans leur développement. Nous proposons
+                des services adaptés à vos objectifs afin d'améliorer votre
+                organisation, votre performance et votre gestion quotidienne.
+            </p>
+
+        </div>
+
+    </section>
+
+
+    <!-- LISTE DES SERVICES -->
+    <section class="services-list-section" id="liste-services">
+
+        <div class="services-container">
+
+            <div class="section-heading">
+                <span class="section-label">CE QUE NOUS FAISONS</span>
+                <h2>Nos domaines d'intervention</h2>
+                <p>
+                    Découvrez les différents services proposés par
+                    notre cabinet.
+                </p>
+            </div>
+
+            <div class="services-grid">
+
+                <article class="service-card">
+                    <div class="service-icon">
+                        <i class="bx bx-user-check"></i>
+                    </div>
+                    <h3>Recrutement et carrières</h3>
+                    <p>
+                        Identification, sélection et accompagnement
+                        des candidats pour répondre aux besoins
+                        des entreprises.
+                    </p>
+                </article>
+
+                <article class="service-card">
+                    <div class="service-icon">
+                        <i class="bx bx-laptop"></i>
+                    </div>
+                    <h3>Digitalisation et gestion RH</h3>
+                    <p>
+                        Mise en place de solutions numériques pour
+                        faciliter la gestion des ressources humaines
+                        et optimiser les processus administratifs.
+                    </p>
+                </article>
+
+                <article class="service-card">
+                    <div class="service-icon">
+                        <i class="bx bx-building-house"></i>
+                    </div>
+                    <h3>Externalisation</h3>
+                    <p>
+                        Prise en charge de certaines activités
+                        administratives et opérationnelles pour
+                        permettre aux entreprises de se concentrer
+                        sur leur cœur de métier.
+                    </p>
+                </article>
+
+                <article class="service-card">
+                    <div class="service-icon">
+                        <i class="bx bx-briefcase"></i>
+                    </div>
+                    <h3>Travail temporaire et intérim</h3>
+                    <p>
+                        Mise à disposition de personnel selon les
+                        besoins temporaires et les exigences des
+                        entreprises.
+                    </p>
+                </article>
+
+                <article class="service-card">
+                    <div class="service-icon">
+                        <i class="bx bx-money"></i>
+                    </div>
+                    <h3>Gestion de paie</h3>
+                    <p>
+                        Accompagnement dans le traitement des salaires,
+                        le suivi des éléments de paie et la gestion
+                        des obligations administratives associées.
+                    </p>
+                </article>
+
+                <article class="service-card">
+                    <div class="service-icon">
+                        <i class="bx bx-book-open"></i>
+                    </div>
+                    <h3>Formation et accompagnement</h3>
+                    <p>
+                        Développement des compétences professionnelles
+                        grâce à des formations adaptées aux besoins
+                        des salariés et des organisations.
+                    </p>
+                </article>
+
+                <article class="service-card">
+                    <div class="service-icon">
+                        <i class="bx bx-broadcast"></i>
+                    </div>
+                    <h3>Communication et IT</h3>
+                    <p>
+                        Accompagnement en communication et solutions
+                        informatiques pour améliorer la visibilité
+                        et les outils de travail des organisations.
+                    </p>
+                </article>
+
+                <article class="service-card">
+                    <div class="service-icon">
+                        <i class="bx bx-calculator"></i>
+                    </div>
+                    <h3>Comptabilité et fiscalité</h3>
+                    <p>
+                        Assistance dans le suivi comptable,
+                        l'organisation financière et les questions
+                        fiscales des entreprises.
+                    </p>
+                </article>
+
+                <article class="service-card">
+                    <div class="service-icon">
+                        <i class="bx bx-briefcase"></i>
+                    </div>
+                    <h3>Droit social</h3>
+                    <p>
+                        Accompagnement et conseils sur les relations
+                        professionnelles et les questions liées
+                        au droit du travail.
+                    </p>
+                </article>
+
+                <article class="service-card">
+                    <div class="service-icon">
+                        <i class="bx bx-bulb"></i>
+                    </div>
+                    <h3>Conseil et création d'entreprise</h3>
+                    <p>
+                        Conseil, orientation et accompagnement des
+                        porteurs de projets dans la création et
+                        le développement de leurs activités.
+                    </p>
+                </article>
+
+                <article class="service-card">
+                    <div class="service-icon">
+                        <i class="bx bx-code-alt"></i>
+                    </div>
+                    <h3>Conception de logiciels</h3>
+                    <p>
+                        Conception et commercialisation de solutions
+                        logicielles adaptées aux besoins des
+                        entreprises et des professionnels.
+                    </p>
+                </article>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- RECRUTEMENT SUR MESURE -->
+    <section class="service-detail-section">
+
+        <div class="services-container detail-grid">
+
+            <div class="detail-content">
+                <span class="section-label">NOTRE SAVOIR-FAIRE</span>
+
+                <h2>Recrutement sur mesure</h2>
+
+                <p>
+                    Nous comprenons que chaque entreprise est unique.
+                    C'est pourquoi nous proposons des solutions de
+                    recrutement adaptées à vos besoins.
+                </p>
+
+                <p>
+                    Que vous recherchiez des professionnels expérimentés
+                    ou de nouveaux talents, nous mobilisons notre expertise
+                    pour identifier les candidats correspondant à vos
+                    attentes et à votre organisation.
+                </p>
+
+                <a href="contact.html" class="services-btn">
+                    Demander un accompagnement
+                </a>
+            </div>
+
+            <div class="detail-image">
+                <img src="images/recrutement.jpg"
+                     alt="Entretien de recrutement professionnel">
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- POURQUOI NOUS CHOISIR -->
+    <section class="why-services">
+
+        <div class="services-container">
+
+            <div class="section-heading">
+                <span class="section-label">NOS ENGAGEMENTS</span>
+                <h2>Pourquoi choisir Dynamic RHCOM ?</h2>
+            </div>
+
+            <div class="why-grid">
+
+                <div class="why-card">
+                    <i class="bx bx-medal"></i>
+                    <h3>Expertise professionnelle</h3>
+                    <p>
+                        Une équipe engagée dans l'accompagnement
+                        des entreprises et des candidats.
+                    </p>
+                </div>
+
+                <div class="why-card">
+                    <i class="bx bx-target-lock"></i>
+                    <h3>Solutions adaptées</h3>
+                    <p>
+                        Des prestations pensées selon les besoins
+                        et les objectifs de chaque organisation.
+                    </p>
+                </div>
+
+                <div class="why-card">
+                    <i class="bx bx-time-five"></i>
+                    <h3>Réactivité</h3>
+                    <p>
+                        Une attention particulière à la qualité
+                        du suivi et au respect des délais.
+                    </p>
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- CONTACT -->
+    <section class="services-contact">
+
+        <div class="services-container">
+
+            <h2>Vous avez besoin de nos services ?</h2>
+
+            <p>
+                Entreprises, organisations et professionnels,
+                Dynamic RHCOM est à votre écoute pour vous accompagner
+                dans la réalisation de vos projets.
+            </p>
+
+            <a href="contact.html" class="services-btn">
+                Contactez-nous
+            </a>
+
+        </div>
+
+    </section>
+
+
+    <!-- ==================== PIED DE PAGE ==================== -->
+<footer class="footer">
+
+  <div class="footer-container">
+
+    <!-- PARTIE SUPÉRIEURE -->
+    <div class="footer-top">
+
+      <!-- Présentation du cabinet -->
+      <div class="footer-brand">
+        <a href="index.html">
+          <img src="images/logo.png" class="footer-logo" alt="Logo Dynamic RHCOM">
+        </a>
+
         <p>
-          DRHCOM est un cabinet spécialisé en Ressources Humaines, 
-          offrant des services de recrutement, de formation et 
-          d’accompagnement professionnel pour les entreprises et les particuliers.
+          Dynamic RHCOM est un cabinet spécialisé dans le conseil en
+          ressources humaines, le recrutement, l’externalisation des
+          services, le travail temporaire (intérim), la formation
+          professionnelle et la communication.
+
+          Implanté à Bamako, dans la Commune V, au quartier
+          Baco-Djicoroni Golf, à proximité de Bara-Musso, dans
+          l’immeuble Basekou Berthé, le cabinet est fondé et dirigé
+          par son Directeur Général, M. Moussa Diarra.
         </p>
       </div>
 
-      <!-- Réseaux sociaux (inchangés) -->
-      <div>
-        <a href="https://www.facebook.com/profile.php?id=61586330245431" target="_blank" rel="noopener noreferrer"><i class="bx bxl-facebook-square"></i></a>
-        <a href="https://www.instagram.com/DRHCOM" target="_blank" rel="noopener noreferrer"><i class="bx bxl-instagram-alt"></i></a>
-        <a href="https://www.linkedin.com/in/cabinet-drhcom-3505a121a" target="_blank" rel="noopener noreferrer"><i class="bx bxl-linkedin-square"></i></a>
-        <a href="https://x.com/MoussaD12239090" target="_blank" rel="noopener noreferrer"><i class="bx bxl-twitter"></i></a>
-        <a href="https://www.youtube.com/@Drhcom888" target="_blank" rel="noopener noreferrer"><i class="bx bxl-youtube"></i></a>
-        <a href="https://vm.tiktok.com/ZMHog4PwqbEUM-KmJDs/" target="_blank" rel="noopener noreferrer"><i class="bx bxl-tiktok"></i></a>
-        <a href="https://wa.me/22376907396" target="_blank" rel="noopener noreferrer"><i class="bx bxl-whatsapp"></i></a>
+      <!-- Drapeau du Mali -->
+      <div class="footer-country">
+        <img src="images/mali.png" alt="Drapeau du Mali">
+        <span>Fiers de contribuer au développement des talents au Mali.</span>
       </div>
+
+      <!-- Réseaux sociaux -->
+      <div class="footer-social">
+        <h3>Suivez-nous</h3>
+
+        <div class="footer-social-links">
+          <a href="https://www.facebook.com/profile.php?id=61586330245431"
+             target="_blank" rel="noopener noreferrer" aria-label="Facebook">
+            <i class="bx bxl-facebook-square"></i>
+          </a>
+
+          <a href="https://www.instagram.com/DRHCOM"
+             target="_blank" rel="noopener noreferrer" aria-label="Instagram">
+            <i class="bx bxl-instagram-alt"></i>
+          </a>
+
+          <a href="https://www.linkedin.com/in/cabinet-drhcom-3505a121a"
+             target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
+            <i class="bx bxl-linkedin-square"></i>
+          </a>
+
+          <a href="https://x.com/MoussaD12239090"
+             target="_blank" rel="noopener noreferrer" aria-label="X">
+            <i class="bx bxl-twitter"></i>
+          </a>
+
+          <a href="https://www.youtube.com/@Drhcom888"
+             target="_blank" rel="noopener noreferrer" aria-label="YouTube">
+            <i class="bx bxl-youtube"></i>
+          </a>
+
+          <a href="https://vm.tiktok.com/ZMHog4PwqbEUM-KmJDs/"
+             target="_blank" rel="noopener noreferrer" aria-label="TikTok">
+            <i class="bx bxl-tiktok"></i>
+          </a>
+
+          <a href="https://wa.me/22376907396"
+             target="_blank" rel="noopener noreferrer" aria-label="WhatsApp">
+            <i class="bx bxl-whatsapp"></i>
+          </a>
+        </div>
+      </div>
+
     </div>
 
-    <div class="bottom">
+    <!-- SÉPARATEUR -->
+    <div class="footer-divider"></div>
 
-      <div>
+    <!-- PARTIE INFÉRIEURE : LIENS -->
+    <div class="footer-links">
+
+      <!-- Services -->
+      <div class="footer-column">
         <h3>Nos Services</h3>
-        <a href="#">Recrutement & Sélection</a>
-        <a href="#">Formation Professionnelle</a>
-        <a href="#">Conseil RH</a>
-        <a href="#">Coaching & Développement</a>
+        <ul>
+          <li><a href="services.html">Recrutement &amp; Sélection</a></li>
+          <li><a href="formation.html">Formation Professionnelle</a></li>
+          <li><a href="services.html">Conseil RH</a></li>
+          <li><a href="services.html">Coaching &amp; Développement</a></li>
+          <li><a href="services.html">Communication IT</a></li>
+        </ul>
       </div>
 
-      <div>
-        <h3>Formations</h3>
-        <a href="#">Leadership & Management</a>
-        <a href="#">Communication Professionnelle</a>
-        <a href="#">Gestion du Temps</a>
-        <a href="#">Développement Personnel</a>
+      <!-- Formations -->
+      <div class="footer-column">
+        <h3>Nos Formations</h3>
+        <ul>
+          <li><a href="formation.html">Leadership &amp; Management</a></li>
+          <li><a href="formation.html">Communication Professionnelle</a></li>
+          <li><a href="formation.html">Gestion du Temps</a></li>
+          <li><a href="formation.html">Développement Personnel</a></li>
+        </ul>
       </div>
 
-      <div>
-        <h3>Contact</h3>
-        <a href="contact.html">Tel: 66373177 / 76907396</a>
-        <a href="contact.html">Email : dynamicrhcom@yahoo.com</a>
-        <a href="#iframe">Adresse : Bamako, Mali</a>
-        <a href="#">Disponible : Lundi - Vendredi de 8h à 17h</a>
+      <!-- Contact -->
+      <div class="footer-column">
+        <h3>Nous contacter</h3>
+        <ul>
+          <li>
+            <i class="bx bx-phone"></i>
+            <a href="tel:+22392920988">+223 92 92 09 88 / +223 76 90 73 96</a>
+          </li>
+          <li>
+            <i class="bx bx-envelope"></i>
+            <a href="mailto:dynamicrhcom@yahoo.com">dynamicrhcom@yahoo.com</a>
+          </li>
+          <li>
+            <i class="bx bx-envelope"></i>
+            <a href="mailto:contact@drhcom.ml">contact@drhcom.ml</a>
+          </li>
+          <li>
+            <i class="bx bx-map"></i>
+            <a href="contact.html">Bamako, Mali</a>
+          </li>
+          <li>
+            <i class="bx bx-time"></i>
+            <span>Lundi - Vendredi : 8h à 17h</span>
+          </li>
+        </ul>
       </div>
 
-      <div>
+      <!-- Informations -->
+      <div class="footer-column">
         <h3>Informations</h3>
-        <a href="about.html">À propos de nous</a>
-        <a href="#">Politique de confidentialité</a>
-        <a href="#">Conditions d'utilisation</a>
-        <a href="#">Mentions légales</a>
+        <ul>
+          <li><a href="about.html">À propos de nous</a></li>
+          <li><a href="contact.html">Nous contacter</a></li>
+          <li><a href="contact.html">Informations légales</a></li>
+        </ul>
       </div>
 
     </div>
+
   </div>
 
-  <p class="droit">© 2026 DRHCOM - Tous droits réservés</p>
+  <!-- COPYRIGHT -->
+  <div class="footer-bottom">
+    <p>
+      © 2026 <strong>Dynamic RHCOM</strong> - Tous droits réservés.
+    </p>
+    <p>Conçu avec professionnalisme au Mali.</p>
+  </div>
+
 </footer>
 
-    <div class="backtotop" id="gotop">
-      <a href="#"><i class="bx bx-chevron-up"></i></a>
-    </div>
+<!-- RETOUR EN HAUT -->
+  <div class="backtotop" id="gotop">
+    <a href="#" aria-label="Retour en haut"><i class="bx bx-chevron-up"></i></a>
+  </div>
 
-    <!-- ------------------- Custom JS ---------------------  -->
+
+    <!-- JAVASCRIPT -->
     <script src="./assets/js/toggle.js"></script>
     <script src="./assets/js/script.js"></script>
+
 </body>
 </html>
