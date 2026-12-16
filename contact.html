@@ -1,151 +1,546 @@
 <!DOCTYPE html>
-<html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>DRHCOM - Recherche d'emplois</title>
-    <!-- ------------ Boxicons Icons link -------  -->
-    <link
-      rel="stylesheet"
-      href="https://unpkg.com/boxicons@latest/css/boxicons.min.css"
-    />
-    <!-- ---------- Custom CSS ---------  -->
-    <link rel="stylesheet" href="./assets/css/style.css" />
-    <link rel="stylesheet" href="./assets/css/contact.css" />
-  </head>
+<html lang="fr">
 
-  <body>
-    <!-- Header  Section-->
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Contact - Dynamic RHCOM</title>
+
+    <!-- Boxicons -->
+    <link
+        rel="stylesheet"
+        href="https://unpkg.com/boxicons@latest/css/boxicons.min.css"
+    >
+
+    <!-- Favicon -->
+    <link rel="shortcut icon" href="./images/favicon.ico" type="image/x-icon">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="./assets/css/style.css">
+    <link rel="stylesheet" href="./assets/css/contact.css">
+</head>
+
+<body class="contact-page">
+
+    <!-- =========================================
+         HEADER
+    ========================================== -->
 
     <header>
-      <div id="navbar" class="objs-width">
-        <a href="index.html">
-          <img src="images/logo.png" class="logo" alt="" />
-        </a>
+        <div id="navbar" class="objs-width">
 
-        <ul id="menu">
-          <li><a href="index.html">Accueil</a></li>
-          <li><a href="about.html">À propos</a></li>
-          <li><a href="formation.html">Nos Formations</a></li>
-          <li><a href="jobs.html">Nos Offres d'emploi</a></li>
-          <li><a href="services.html">Services</a></li>
-          <li><a href="contact.html">Contact</a></li>
-          <button id="w-btn">Rejoindre</button>
-        </ul>
-        <i id="bar" class="bx bx-menu"></i>
-      </div>
-    </header>
-    <!-- Contact Section -->
-    <section class="contact obj-width sec-space">
-      <h2>Nous contacter</h2>
-      <p>Services les plus consultés et les plus vendus de tous les temps</p>
-      <div class="contact-row">
-        <div class="contact-col">
-          <img src="images/contact.svg" alt="" />
+            <a href="index.html">
+                <img src="images/logo.png" class="logo" alt="Logo Dynamic RHCOM">
+            </a>
+
+            <ul id="menu">
+                <li><a href="index.html">Accueil</a></li>
+                <li><a href="about.html">À propos</a></li>
+                <li><a href="formation.html">Nos Formations</a></li>
+                <li><a href="jobs.html">Nos Offres d'emploi</a></li>
+                <li><a href="services.html">Services</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <button id="w-btn">Rejoindre</button>
+            </ul>
+
+            <i id="bar" class="bx bx-menu"></i>
         </div>
-        <div class="contact-col">
-          <form action="https://formspree.io/f/xykbplqe" method="POST">
-            <div class="input-box">
-                <label for="subject">Subject:</label>
-                <input type="text" id="subject" name="subject" required />
-              </div>
-            <div class="input-box">
-              <label for="name">Name:</label>
-               <input type="text" id="name" name="name" required />
+    </header>
+
+
+    <!-- =========================================
+         BANNIÈRE CONTACT
+    ========================================== -->
+
+    <section class="contact-hero">
+
+        <div class="contact-hero-overlay"></div>
+
+        <div class="contact-hero-content">
+
+            <span class="contact-label">DYNAMIC RHCOM</span>
+
+            <h1>Contactez-nous</h1>
+
+            <p class="contact-hero-description">
+                Nous sommes à votre écoute pour répondre à vos questions
+                et vous accompagner dans vos projets professionnels.
+            </p>
+
+            <p class="contact-hero-text">
+                Vous souhaitez obtenir des informations sur nos services,
+                nos formations ou nos offres d'emploi ?
+                Notre équipe est disponible pour vous accompagner.
+            </p>
+
+            <a href="#contact-form" class="contact-button">
+                Envoyer un message
+                <i class="bx bx-right-arrow-alt"></i>
+            </a>
+
+        </div>
+    </section>
+
+
+    <!-- =========================================
+         INTRODUCTION
+    ========================================== -->
+
+    <section class="contact-intro">
+
+        <div class="contact-section-heading">
+
+            <span>Restons en contact</span>
+
+            <h2>Comment pouvons-nous vous aider ?</h2>
+
+            <p>
+                Dynamic RHCOM met à votre disposition plusieurs moyens
+                pour nous joindre. Contactez-nous pour toute demande
+                d'information ou de collaboration.
+            </p>
+
+        </div>
+
+
+        <!-- INFORMATIONS DE CONTACT -->
+
+        <div class="contact-info-grid">
+
+            <article class="contact-info-card">
+
+                <div class="contact-info-icon">
+                    <i class="bx bx-phone"></i>
+                </div>
+
+                <h3>Téléphone</h3>
+
+                <p>Appelez-nous directement pour vos demandes.</p>
+
+                <a href="tel:+22392920988">92 92 09 88</a>
+                <a href="tel:+22376907396">76 90 73 96</a>
+                <a href="tel:+22362037931">62 03 79 31</a>
+
+            </article>
+
+
+            <article class="contact-info-card">
+
+                <div class="contact-info-icon">
+                    <i class="bx bx-envelope"></i>
+                </div>
+
+                <h3>Adresse e-mail</h3>
+
+                <p>Écrivez-nous pour obtenir plus d'informations.</p>
+
+                <a href="mailto:dynamicrhcom@yahoo.com">
+                    dynamicrhcom@yahoo.com
+                </a>
+
+                <a href="mailto:contact@drhcom.ml">
+                    contact@drhcom.ml
+                </a>
+
+            </article>
+
+
+            <article class="contact-info-card">
+
+                <div class="contact-info-icon">
+                    <i class="bx bx-map"></i>
+                </div>
+
+                <h3>Notre adresse</h3>
+
+                <p>
+                    Bamako, Commune V, Baco-Djicoroni Golf,
+                    près de Bara-Musso, Immeuble Basekou Berthé.
+                </p>
+
+                <a href="#contact-map">Voir sur la carte</a>
+
+            </article>
+
+
+            <article class="contact-info-card">
+
+                <div class="contact-info-icon">
+                    <i class="bx bx-time-five"></i>
+                </div>
+
+                <h3>Nos horaires</h3>
+
+                <p>Nous sommes disponibles pour vous accueillir.</p>
+
+                <strong>Lundi - Vendredi</strong>
+                <strong>08h00 - 17h00</strong>
+
+            </article>
+
+        </div>
+    </section>
+
+
+    <!-- =========================================
+         FORMULAIRE DE CONTACT
+    ========================================== -->
+
+    <section class="contact-form-section" id="contact-form">
+
+        <div class="contact-form-container">
+
+            <!-- COLONNE GAUCHE -->
+
+            <div class="contact-form-aside">
+
+                <span>Écrivez-nous</span>
+
+                <h2>Parlons de votre projet</h2>
+
+                <p>
+                    Remplissez le formulaire ci-contre.
+                    Notre équipe prendra connaissance de votre demande
+                    et vous répondra dans les meilleurs délais.
+                </p>
+
+                <div class="contact-aside-item">
+                    <i class="bx bx-phone"></i>
+
+                    <div>
+                        <h3>Téléphone</h3>
+                        <p>+223 92 92 09 88 / 76 90 73 96 <br>+223 62 03 79 31</p>
+                    </div>
+                </div>
+
+                <div class="contact-aside-item">
+                    <i class="bx bx-envelope"></i>
+
+                    <div>
+                        <h3>E-mail</h3>
+                        <p>contact@drhcom.ml</p>
+                    </div>
+                </div>
+
+                <div class="contact-aside-item">
+                    <i class="bx bx-map"></i>
+
+                    <div>
+                        <h3>Localisation</h3>
+                        <p>Bamako, Mali</p>
+                    </div>
+                </div>
+
             </div>
 
-              <div class="input-box">
-                <label for="email">Email:</label>
-                <input type="email" id="email" name="email" required />
-              </div>
 
-              <div class="input-box">
-                <label for="message">Message:</label>
-                <textarea id="message" name="message" cols="10"></textarea>
-              </div>
-                <button type="submit" id="g-btn" class="contact-btn">Envoyer</button>
-          </form>
+            <!-- COLONNE DROITE : FORMULAIRE -->
+
+            <div class="contact-form-wrapper">
+
+                <h2>Envoyez-nous un message</h2>
+
+                <p>
+                    Tous les champs marqués d'un astérisque sont obligatoires.
+                </p>
+
+                <form action="https://formspree.io/f/xykbplqe" method="POST">
+
+                    <div class="contact-input-group">
+
+                        <label for="subject">Objet de votre demande *</label>
+
+                        <input
+                            type="text"
+                            id="subject"
+                            name="subject"
+                            placeholder="Ex : Demande d'information"
+                            required
+                        >
+
+                    </div>
+
+
+                    <div class="contact-input-row">
+
+                        <div class="contact-input-group">
+
+                            <label for="name">Nom complet *</label>
+
+                            <input
+                                type="text"
+                                id="name"
+                                name="name"
+                                placeholder="Votre nom complet"
+                                autocomplete="name"
+                                required
+                            >
+
+                        </div>
+
+
+                        <div class="contact-input-group">
+
+                            <label for="email">Adresse e-mail *</label>
+
+                            <input
+                                type="email"
+                                id="email"
+                                name="email"
+                                placeholder="exemple@email.com"
+                                autocomplete="email"
+                                required
+                            >
+
+                        </div>
+
+                    </div>
+
+
+                    <div class="contact-input-group">
+
+                        <label for="phone">Téléphone</label>
+
+                        <input
+                            type="tel"
+                            id="phone"
+                            name="phone"
+                            placeholder="Votre numéro de téléphone"
+                            autocomplete="tel"
+                        >
+
+                    </div>
+
+
+                    <div class="contact-input-group">
+
+                        <label for="message">Votre message *</label>
+
+                        <textarea
+                            id="message"
+                            name="message"
+                            rows="6"
+                            placeholder="Écrivez votre message ici..."
+                            required
+                        ></textarea>
+
+                    </div>
+
+
+                    <button type="submit" class="contact-submit-button">
+                        Envoyer le message
+                        <i class="bx bx-send"></i>
+                    </button>
+
+                </form>
+
+            </div>
+
         </div>
-      </div>
     </section>
 
-    <section class="maps obj-width">
-      <iframe class="iframe" src="https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d486.76027447252613!2d-8.0089034!3d12.5768317!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0xe51cf0002676d45%3A0xc58a5e0b5feb214e!2sCabinet%20Dynamic%20DRHCOM!5e0!3m2!1sfr!2sml!4v1774653938679!5m2!1sfr!2sml" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+
+    <!-- =========================================
+         LOCALISATION GOOGLE MAPS
+    ========================================== -->
+
+    <section class="contact-map-section" id="contact-map">
+
+        <div class="contact-section-heading">
+
+            <span>Nous trouver</span>
+
+            <h2>Localisez notre cabinet</h2>
+
+            <p>
+                Retrouvez le cabinet Dynamic RHCOM à Bamako,
+                Commune V, Baco-Djicoroni Golf.
+            </p>
+
+        </div>
+
+        <div class="contact-map-container">
+
+            <iframe
+                src="https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d486.76027447252613!2d-8.0089034!3d12.5768317!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0xe51cf0002676d45%3A0xc58a5e0b5feb214e!2sCabinet%20Dynamic%20DRHCOM!5e0!3m2!1sfr!2sml!4v1774653938679!5m2!1sfr!2sml"
+                title="Localisation du cabinet Dynamic RHCOM à Bamako"
+                loading="lazy"
+                allowfullscreen
+                referrerpolicy="no-referrer-when-downgrade">
+            </iframe>
+
+        </div>
     </section>
 
-    <!-- Footer  Section-->
 
-   <footer class="footer">
-  <div class="obj-width">
-    
-    <div class="top">
-      <div>
-        <img src="images/logo.png" class="logo" alt="Logo DRHCOM" />
+  <!-- ==================== PIED DE PAGE ==================== -->
+<footer class="footer">
+
+  <div class="footer-container">
+
+    <!-- PARTIE SUPÉRIEURE -->
+    <div class="footer-top">
+
+      <!-- Présentation du cabinet -->
+      <div class="footer-brand">
+        <a href="index.html">
+          <img src="images/logo.png" class="footer-logo" alt="Logo Dynamic RHCOM">
+        </a>
+
         <p>
-          DRHCOM est un cabinet spécialisé en Ressources Humaines, 
-          offrant des services de recrutement, de formation et 
-          d’accompagnement professionnel pour les entreprises et les particuliers.
+          Dynamic RHCOM est un cabinet spécialisé dans le conseil en
+          ressources humaines, le recrutement, l’externalisation des
+          services, le travail temporaire (intérim), la formation
+          professionnelle et la communication.
+
+          Implanté à Bamako, dans la Commune V, au quartier
+          Baco-Djicoroni Golf, à proximité de Bara-Musso, dans
+          l’immeuble Basekou Berthé, le cabinet est fondé et dirigé
+          par son Directeur Général, M. Moussa Diarra.
         </p>
       </div>
 
-      <!-- Réseaux sociaux (inchangés) -->
-      <div>
-        <a href="https://www.facebook.com/profile.php?id=61586330245431" target="_blank" rel="noopener noreferrer"><i class="bx bxl-facebook-square"></i></a>
-        <a href="https://www.instagram.com/DRHCOM" target="_blank" rel="noopener noreferrer"><i class="bx bxl-instagram-alt"></i></a>
-        <a href="https://www.linkedin.com/in/cabinet-drhcom-3505a121a" target="_blank" rel="noopener noreferrer"><i class="bx bxl-linkedin-square"></i></a>
-        <a href="https://x.com/MoussaD12239090" target="_blank" rel="noopener noreferrer"><i class="bx bxl-twitter"></i></a>
-        <a href="https://www.youtube.com/@Drhcom888" target="_blank" rel="noopener noreferrer"><i class="bx bxl-youtube"></i></a>
-        <a href="https://vm.tiktok.com/ZMHog4PwqbEUM-KmJDs/" target="_blank" rel="noopener noreferrer"><i class="bx bxl-tiktok"></i></a>
-        <a href="https://wa.me/22376907396" target="_blank" rel="noopener noreferrer"><i class="bx bxl-whatsapp"></i></a>
+      <!-- Drapeau du Mali -->
+      <div class="footer-country">
+        <img src="images/mali.png" alt="Drapeau du Mali">
+        <span>Fiers de contribuer au développement des talents au Mali.</span>
       </div>
+
+      <!-- Réseaux sociaux -->
+      <div class="footer-social">
+        <h3>Suivez-nous</h3>
+
+        <div class="footer-social-links">
+          <a href="https://www.facebook.com/profile.php?id=61586330245431"
+             target="_blank" rel="noopener noreferrer" aria-label="Facebook">
+            <i class="bx bxl-facebook-square"></i>
+          </a>
+
+          <a href="https://www.instagram.com/DRHCOM"
+             target="_blank" rel="noopener noreferrer" aria-label="Instagram">
+            <i class="bx bxl-instagram-alt"></i>
+          </a>
+
+          <a href="https://www.linkedin.com/in/cabinet-drhcom-3505a121a"
+             target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
+            <i class="bx bxl-linkedin-square"></i>
+          </a>
+
+          <a href="https://x.com/MoussaD12239090"
+             target="_blank" rel="noopener noreferrer" aria-label="X">
+            <i class="bx bxl-twitter"></i>
+          </a>
+
+          <a href="https://www.youtube.com/@Drhcom888"
+             target="_blank" rel="noopener noreferrer" aria-label="YouTube">
+            <i class="bx bxl-youtube"></i>
+          </a>
+
+          <a href="https://vm.tiktok.com/ZMHog4PwqbEUM-KmJDs/"
+             target="_blank" rel="noopener noreferrer" aria-label="TikTok">
+            <i class="bx bxl-tiktok"></i>
+          </a>
+
+          <a href="https://wa.me/22376907396"
+             target="_blank" rel="noopener noreferrer" aria-label="WhatsApp">
+            <i class="bx bxl-whatsapp"></i>
+          </a>
+        </div>
+      </div>
+
     </div>
 
-    <div class="bottom">
+    <!-- SÉPARATEUR -->
+    <div class="footer-divider"></div>
 
-      <div>
+    <!-- PARTIE INFÉRIEURE : LIENS -->
+    <div class="footer-links">
+
+      <!-- Services -->
+      <div class="footer-column">
         <h3>Nos Services</h3>
-        <a href="jobs.html">Recrutement & Sélection</a>
-        <a href="formation.html">Formation Professionnelle</a>
-        <a href="#">Conseil RH</a>
-        <a href="#">Coaching & Développement</a>
+        <ul>
+          <li><a href="services.html">Recrutement &amp; Sélection</a></li>
+          <li><a href="formation.html">Formation Professionnelle</a></li>
+          <li><a href="services.html">Conseil RH</a></li>
+          <li><a href="services.html">Coaching &amp; Développement</a></li>
+          <li><a href="services.html">Communication IT</a></li>
+        </ul>
       </div>
 
-      <div>
-        <h3>Formations</h3>
-        <a href="#">Leadership & Management</a>
-        <a href="#">Communication Professionnelle</a>
-        <a href="#">Gestion du Temps</a>
-        <a href="#">Développement Personnel</a>
+      <!-- Formations -->
+      <div class="footer-column">
+        <h3>Nos Formations</h3>
+        <ul>
+          <li><a href="formation.html">Leadership &amp; Management</a></li>
+          <li><a href="formation.html">Communication Professionnelle</a></li>
+          <li><a href="formation.html">Gestion du Temps</a></li>
+          <li><a href="formation.html">Développement Personnel</a></li>
+        </ul>
       </div>
 
-      <div>
-        <h3>Contact</h3>
-        <a href="contact.html">Tel: 66373177 / 76907396</a>
-        <a href="contact.html">Email : dynamicrhcom@yahoo.com</a>
-        <a href="#iframe">Adresse : Bamako, Mali</a>
-        <a href="#">Disponible : Lundi - Vendredi de 8h à 17h</a>
+      <!-- Contact -->
+      <div class="footer-column">
+        <h3>Nous contacter</h3>
+        <ul>
+          <li>
+            <i class="bx bx-phone"></i>
+            <a href="tel:+22392920988">+223 92 92 09 88 / +223 76 90 73 96</a>
+          </li>
+          <li>
+            <i class="bx bx-envelope"></i>
+            <a href="mailto:dynamicrhcom@yahoo.com">dynamicrhcom@yahoo.com</a>
+          </li>
+          <li>
+            <i class="bx bx-envelope"></i>
+            <a href="mailto:contact@drhcom.ml">contact@drhcom.ml</a>
+          </li>
+          <li>
+            <i class="bx bx-map"></i>
+            <a href="contact.html">Bamako, Mali</a>
+          </li>
+          <li>
+            <i class="bx bx-time"></i>
+            <span>Lundi - Vendredi : 8h à 17h</span>
+          </li>
+        </ul>
       </div>
 
-      <div>
+      <!-- Informations -->
+      <div class="footer-column">
         <h3>Informations</h3>
-        <a href="about.html">À propos de nous</a>
-        <a href="#">Politique de confidentialité</a>
-        <a href="#">Conditions d'utilisation</a>
-        <a href="#">Mentions légales</a>
+        <ul>
+          <li><a href="about.html">À propos de nous</a></li>
+          <li><a href="contact.html">Nous contacter</a></li>
+          <li><a href="contact.html">Informations légales</a></li>
+        </ul>
       </div>
 
     </div>
+
   </div>
 
-  <p class="droit">© 2026 DRHCOM - Tous droits réservés</p>
+  <!-- COPYRIGHT -->
+  <div class="footer-bottom">
+    <p>
+      © 2026 <strong>Dynamic RHCOM</strong> - Tous droits réservés.
+    </p>
+    <p>Conçu avec professionnalisme au Mali.</p>
+  </div>
+
 </footer>
 
-    <div class="backtotop" id="gotop">
-      <a href="#"><i class="bx bx-chevron-up"></i></a>
-    </div>
+  <!-- RETOUR EN HAUT -->
+  <div class="backtotop" id="gotop">
+    <a href="#" aria-label="Retour en haut"><i class="bx bx-chevron-up"></i></a>
+  </div>
 
-    <!-- ------------------- Custom JS ---------------------  -->
+
+    <!-- JAVASCRIPT -->
+
     <script src="./assets/js/toggle.js"></script>
     <script src="./assets/js/script.js"></script>
-  </body>
+
+</body>
 </html>
