@@ -1,69 +1,480 @@
-/* ------------------ SECTION INFO DIARRA ------------------ */
-.info-diarra {
-    max-width: 800px;
-    margin: 3rem auto;
-    padding: 2rem;
-    background: #ffffff;
-    border-radius: 15px;
-    box-shadow: 0 8px 25px rgba(0,0,0,0.1);
-    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-    transition: transform 0.3s ease, box-shadow 0.3s ease;
+
+/* =========================================
+   PAGE INFORMATIONS - MOUSSA DIARRA
+   DYNAMIC RHCOM
+========================================= */
+
+.diarra-page {
+  background: #ffffff;
+  color: #172033;
+  overflow-x: hidden;
 }
 
-.info-diarra:hover {
-    transform: translateY(-5px);
-    box-shadow: 0 12px 30px rgba(0,0,0,0.2);
+
+/* =========================================
+   HERO SECTION
+========================================= */
+
+.diarra-page .diarra-hero {
+  position: relative;
+  min-height: 400px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 75px 8%;
+
+  background:
+    linear-gradient(
+      110deg,
+      rgba(3, 20, 75, 0.94),
+      rgba(4, 41, 252, 0.75)
+    ),
+    url("../../images/main-image.jpg") center/cover no-repeat;
 }
 
-/* ------------------ TITRE ------------------ */
-.info-diarra h3 {
-    font-size: 1.8rem;
-    margin-top: 40px;
-    margin-bottom: 1.5rem;
-    text-align: center;
-    font-weight: 700;
-    background: linear-gradient(135deg, #0429fc, #ff7f00); /* bleu → orange */
-    -webkit-background-clip: text;
-    -webkit-text-fill-color: transparent;
+.diarra-page .diarra-hero-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    90deg,
+    rgba(2, 18, 65, 0.3),
+    transparent
+  );
 }
 
-/* ------------------ PARAGRAPHES ------------------ */
-.info-diarra p {
-    font-size: 1rem;
-    line-height: 1.7;
-    color: #333;
-    margin-bottom: 10px;
-    padding: 10px 15px;
-    border-left: 4px solid #0429fc;
-    background: rgba(4,41,252,0.03);
-    border-radius: 5px;
-    transition: all 0.3s ease;
+.diarra-page .diarra-hero-content {
+  position: relative;
+  z-index: 1;
+  max-width: 850px;
+  width: 100%;
+  text-align: center;
+  color: #ffffff;
 }
 
-/* Effet hover */
-.info-diarra p:hover {
-    border-left: 4px solid #ff7f00;
-    background: rgba(255,127,0,0.08);
-    transform: translateX(5px);
+.diarra-page .diarra-hero-label {
+  display: inline-block;
+  margin-bottom: 18px;
+  color: #ff9b32;
+  font-size: 14px;
+  font-weight: 800;
+  letter-spacing: 2px;
 }
 
-/* ------------------ STRONG (LABELS) ------------------ */
-.info-diarra strong {
-    color: #0429fc;
-    font-weight: 600;
+.diarra-page .diarra-hero-content h1 {
+  margin-bottom: 18px;
+  color: #ffffff;
+  font-size: clamp(35px, 5vw, 55px);
+  font-weight: 800;
+  line-height: 1.2;
 }
 
-/* ------------------ RESPONSIVE ------------------ */
-@media (max-width: 768px) {
-    .info-diarra {
-        padding: 1.5rem;
-    }
+.diarra-page .diarra-hero-content p {
+  max-width: 650px;
+  margin: 0 auto 28px;
+  color: #edf2ff;
+  font-size: 17px;
+  line-height: 1.8;
+}
 
-    .info-diarra h3 {
-        font-size: 1.5rem;
-    }
+.diarra-page .diarra-hero-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  padding: 14px 27px;
+  border-radius: 7px;
+  background: #ff7f00;
+  color: #ffffff;
+  text-decoration: none;
+  font-size: 15px;
+  font-weight: 700;
+  transition: 0.3s ease;
+}
 
-    .info-diarra p {
-        font-size: 0.95rem;
-    }
+.diarra-page .diarra-hero-btn:hover {
+  background: #ffffff;
+  color: #0429fc;
+  transform: translateY(-3px);
+}
+
+
+/* =========================================
+   INTRODUCTION
+========================================= */
+
+.diarra-page .diarra-intro {
+  padding: 70px 8%;
+  background: #ffffff;
+}
+
+.diarra-page .diarra-intro-content {
+  max-width: 900px;
+  margin: auto;
+  text-align: center;
+}
+
+.diarra-page .diarra-section-label {
+  display: inline-block;
+  margin-bottom: 14px;
+  color: #ff7f00;
+  font-size: 13px;
+  font-weight: 800;
+  letter-spacing: 2px;
+}
+
+.diarra-page .diarra-intro-content h2,
+.diarra-page .diarra-section-heading h2 {
+  margin-bottom: 18px;
+  color: #142d59;
+  font-size: clamp(26px, 4vw, 36px);
+  font-weight: 800;
+  line-height: 1.35;
+}
+
+.diarra-page .diarra-intro-content p {
+  color: #667085;
+  font-size: 16px;
+  line-height: 1.9;
+}
+
+
+/* =========================================
+   INFORMATIONS SECTION
+========================================= */
+
+.diarra-page .diarra-information-section {
+  padding: 75px 7%;
+  background: #f4f7ff;
+  scroll-margin-top: 30px;
+}
+
+.diarra-page .diarra-section-heading {
+  max-width: 750px;
+  margin: 0 auto 45px;
+  text-align: center;
+}
+
+.diarra-page .diarra-section-heading p {
+  color: #667085;
+  font-size: 16px;
+  line-height: 1.7;
+}
+
+
+/* =========================================
+   INFORMATION CARDS
+========================================= */
+
+.diarra-page .diarra-information-container {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 25px;
+  max-width: 1100px;
+  margin: auto;
+}
+
+.diarra-page .diarra-card {
+  min-width: 0;
+  padding: 30px;
+  background: #ffffff;
+  border: 1px solid #e7ecf5;
+  border-radius: 13px;
+  box-shadow: 0 8px 25px rgba(25, 50, 90, 0.05);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.diarra-page .diarra-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 15px 35px rgba(25, 50, 90, 0.11);
+}
+
+.diarra-page .diarra-card-wide {
+  grid-column: span 2;
+}
+
+.diarra-page .diarra-card-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 58px;
+  height: 58px;
+  margin-bottom: 20px;
+  border-radius: 12px;
+  background: #edf2ff;
+  color: #0429fc;
+}
+
+.diarra-page .diarra-card-icon i {
+  font-size: 30px;
+}
+
+.diarra-page .diarra-card h3 {
+  margin-bottom: 22px;
+  color: #142d59;
+  font-size: 21px;
+  font-weight: 800;
+}
+
+
+/* =========================================
+   CONTACT INFORMATION
+========================================= */
+
+.diarra-page .diarra-info-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 14px;
+  padding: 15px 0;
+  border-bottom: 1px solid #edf0f5;
+}
+
+.diarra-page .diarra-info-item:last-child {
+  border-bottom: none;
+}
+
+.diarra-page .diarra-info-item > i {
+  margin-top: 3px;
+  color: #ff7f00;
+  font-size: 22px;
+}
+
+.diarra-page .diarra-info-item div {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  min-width: 0;
+}
+
+.diarra-page .diarra-info-item span {
+  color: #8993a5;
+  font-size: 13px;
+}
+
+.diarra-page .diarra-info-item strong {
+  color: #263b5d;
+  font-size: 15px;
+  font-weight: 700;
+  overflow-wrap: anywhere;
+}
+
+
+/* =========================================
+   PROFESSIONS
+========================================= */
+
+.diarra-page .diarra-profession-list {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+  padding: 0;
+  margin: 0;
+  list-style: none;
+}
+
+.diarra-page .diarra-profession-list li {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  color: #667085;
+  font-size: 15px;
+  line-height: 1.7;
+}
+
+.diarra-page .diarra-profession-list li i {
+  flex-shrink: 0;
+  margin-top: 3px;
+  color: #ff7f00;
+  font-size: 20px;
+}
+
+
+/* =========================================
+   EXPERIENCE
+========================================= */
+
+.diarra-page .diarra-experience {
+  padding: 20px;
+  margin-bottom: 15px;
+  border-left: 4px solid #0429fc;
+  border-radius: 7px;
+  background: #f5f7ff;
+  transition: 0.3s ease;
+}
+
+.diarra-page .diarra-experience:hover {
+  border-left-color: #ff7f00;
+  background: #fff8f0;
+}
+
+.diarra-page .diarra-experience-date {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  margin-bottom: 12px;
+  color: #0429fc;
+  font-size: 15px;
+  font-weight: 800;
+}
+
+.diarra-page .diarra-experience-date i {
+  font-size: 20px;
+}
+
+.diarra-page .diarra-experience p {
+  color: #667085;
+  font-size: 15px;
+  line-height: 1.8;
+}
+
+
+/* =========================================
+   SKILLS
+========================================= */
+
+.diarra-page .diarra-skills-intro {
+  margin-bottom: 20px;
+  color: #667085;
+  font-size: 15px;
+}
+
+.diarra-page .diarra-skills {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 15px;
+}
+
+.diarra-page .diarra-skill {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 15px;
+  border-radius: 7px;
+  background: #f0f4ff;
+  color: #344563;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.diarra-page .diarra-skill i {
+  flex-shrink: 0;
+  color: #ff7f00;
+  font-size: 20px;
+}
+
+
+/* =========================================
+   CALL TO ACTION
+========================================= */
+
+.diarra-page .diarra-cta {
+  padding: 75px 8%;
+  background: linear-gradient(110deg, #05247e, #0429fc);
+  text-align: center;
+}
+
+.diarra-page .diarra-cta-content {
+  max-width: 850px;
+  margin: auto;
+}
+
+.diarra-page .diarra-cta-content > span {
+  color: #ffad55;
+  font-size: 13px;
+  font-weight: 800;
+  letter-spacing: 2px;
+}
+
+.diarra-page .diarra-cta-content h2 {
+  margin: 18px 0;
+  color: #ffffff;
+  font-size: clamp(25px, 4vw, 35px);
+  line-height: 1.4;
+}
+
+.diarra-page .diarra-cta-content p {
+  margin-bottom: 28px;
+  color: #e3eaff;
+  font-size: 16px;
+  line-height: 1.8;
+}
+
+.diarra-page .diarra-cta-content a {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  padding: 14px 27px;
+  border-radius: 7px;
+  background: #ff7f00;
+  color: #ffffff;
+  text-decoration: none;
+  font-weight: 700;
+  transition: 0.3s ease;
+}
+
+.diarra-page .diarra-cta-content a:hover {
+  background: #ffffff;
+  color: #0429fc;
+}
+
+
+/* =========================================
+   RESPONSIVE - TABLET
+========================================= */
+
+@media (max-width: 900px) {
+
+  .diarra-page .diarra-information-section {
+    padding: 65px 5%;
+  }
+
+  .diarra-page .diarra-card {
+    padding: 25px;
+  }
+
+}
+
+
+/* =========================================
+   RESPONSIVE - MOBILE
+========================================= */
+
+@media (max-width: 600px) {
+
+  .diarra-page .diarra-hero {
+    min-height: 350px;
+    padding: 60px 6%;
+  }
+
+  .diarra-page .diarra-hero-content p {
+    font-size: 15px;
+  }
+
+  .diarra-page .diarra-intro {
+    padding: 55px 6%;
+  }
+
+  .diarra-page .diarra-information-section {
+    padding: 55px 5%;
+  }
+
+  .diarra-page .diarra-information-container {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+
+  .diarra-page .diarra-card-wide {
+    grid-column: span 1;
+  }
+
+  .diarra-page .diarra-card {
+    padding: 22px;
+  }
+
+  .diarra-page .diarra-skills {
+    grid-template-columns: 1fr;
+  }
+
+  .diarra-page .diarra-cta {
+    padding: 55px 6%;
+  }
+
 }
