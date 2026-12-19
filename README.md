@@ -15,7 +15,7 @@
 
 <div align="center">
   <br />
-      <img src="https://github.com/user-attachments/assets/128cc92e-37be-4506-b302-d46212ec72cb" alt="Project Banner">
+      <img src="images/projet.png" alt="Project Banner">
       <br />
   <br />
   <br />
