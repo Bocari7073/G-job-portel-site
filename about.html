@@ -20,6 +20,7 @@
     <link rel="stylesheet" href="./assets/css/style.css">
     <link rel="stylesheet" href="./assets/css/about.css">
     <link rel="stylesheet" href="./assets/css/contact.css">
+    <link rel="stylesheet" href="./assets/css/galerie.css">
 </head>
 
 <body>
@@ -334,8 +335,281 @@
         </div>
     </section>
 
+<section class="galerie-section" id="galerie">
 
-    <!-- =========================================
+    <div class="galerie-container">
+
+        <!-- EN-TÊTE -->
+        <div class="galerie-header">
+            <span class="galerie-label">NOTRE UNIVERS EN IMAGES</span>
+
+            <h2>Découvrez Dynamic RHCOM</h2>
+
+            <p>
+                À travers cette galerie, découvrez les moments forts de
+                la vie de notre cabinet, nos activités professionnelles,
+                nos formations, nos rencontres et nos différentes
+                réalisations au service des entreprises et des talents.
+            </p>
+
+            <div class="galerie-line"></div>
+        </div>
+
+        <!-- CATÉGORIES -->
+        <div class="galerie-filters">
+
+            <button class="galerie-filter active" data-filter="all">
+                Toutes les images
+            </button>
+
+            <button class="galerie-filter" data-filter="formation">
+                Formations
+            </button>
+
+            <button class="galerie-filter" data-filter="recrutement">
+                Recrutement
+            </button>
+
+            <button class="galerie-filter" data-filter="cabinet">
+                Vie du cabinet
+            </button>
+
+            <button class="galerie-filter" data-filter="evenement">
+                Événements
+            </button>
+
+        </div>
+
+        <!-- GRILLE DES IMAGES -->
+        <div class="galerie-grid">
+
+            <!-- IMAGE 1 -->
+            <article class="galerie-card"
+                     data-category="formation">
+
+                <img src="images/for.jpeg"
+                     alt="Formation professionnelle Dynamic RHCOM"
+                     loading="lazy">
+
+                <div class="galerie-overlay">
+
+                    <span class="galerie-category">
+                        Formation
+                    </span>
+
+                    <h3>Formation professionnelle</h3>
+
+                    <p>
+                        Des programmes de formation adaptés pour
+                        renforcer les compétences, développer les
+                        connaissances et améliorer les performances
+                        professionnelles.
+                    </p>
+
+                    <button class="galerie-view"
+                            aria-label="Voir l'image en grand">
+                        <i class="bx bx-plus"></i>
+                    </button>
+
+                </div>
+            </article>
+
+
+            <!-- IMAGE 2 -->
+            <article class="galerie-card"
+                     data-category="recrutement">
+
+                <img src="images/galerie2.jpeg"
+                     alt="Activités de recrutement"
+                     loading="lazy">
+
+                <div class="galerie-overlay">
+
+                    <span class="galerie-category">
+                        Recrutement
+                    </span>
+
+                    <h3>Recrutement et sélection</h3>
+
+                    <p>
+                        Nous accompagnons les entreprises dans
+                        l'identification, l'évaluation et la sélection
+                        des meilleurs profils selon leurs besoins.
+                    </p>
+
+                    <button class="galerie-view"
+                            aria-label="Voir l'image en grand">
+                        <i class="bx bx-plus"></i>
+                    </button>
+
+                </div>
+            </article>
+
+
+            <!-- IMAGE 3 -->
+            <article class="galerie-card"
+                     data-category="cabinet">
+
+                <img src="images/galerie3.jpeg"
+                     alt="Équipe Dynamic RHCOM"
+                     loading="lazy">
+
+                <div class="galerie-overlay">
+
+                    <span class="galerie-category">
+                        Vie du cabinet
+                    </span>
+
+                    <h3>Notre équipe au quotidien</h3>
+
+                    <p>
+                        Découvrez les femmes et les hommes qui
+                        contribuent chaque jour à la réalisation
+                        de nos missions et à la satisfaction de
+                        nos partenaires.
+                    </p>
+
+                    <button class="galerie-view"
+                            aria-label="Voir l'image en grand">
+                        <i class="bx bx-plus"></i>
+                    </button>
+
+                </div>
+            </article>
+
+
+            <!-- IMAGE 4 -->
+            <article class="galerie-card"
+                     data-category="evenement">
+
+                <img src="images/galerie4.jpeg"
+                     alt="Événements professionnels"
+                     loading="lazy">
+
+                <div class="galerie-overlay">
+
+                    <span class="galerie-category">
+                        Événements
+                    </span>
+
+                    <h3>Rencontres professionnelles</h3>
+
+                    <p>
+                        Des échanges et des rencontres qui favorisent
+                        le partage d'expériences, la collaboration
+                        et le développement de nouveaux partenariats.
+                    </p>
+
+                    <button class="galerie-view"
+                            aria-label="Voir l'image en grand">
+                        <i class="bx bx-plus"></i>
+                    </button>
+
+                </div>
+            </article>
+
+
+            <!-- IMAGE 5 -->
+            <article class="galerie-card"
+                     data-category="formation">
+
+                <img src="images/picture2.png"
+                     alt="Accompagnement et développement des compétences"
+                     loading="lazy">
+
+                <div class="galerie-overlay">
+
+                    <span class="galerie-category">
+                        Accompagnement
+                    </span>
+
+                    <h3>Développement des compétences</h3>
+
+                    <p>
+                        Nous favorisons l'évolution professionnelle
+                        à travers le conseil, l'accompagnement
+                        personnalisé et le renforcement des capacités.
+                    </p>
+
+                    <button class="galerie-view"
+                            aria-label="Voir l'image en grand">
+                        <i class="bx bx-plus"></i>
+                    </button>
+
+                </div>
+            </article>
+
+
+            <!-- IMAGE 6 -->
+            <article class="galerie-card"
+                     data-category="cabinet">
+
+                <img src="images/galerie6.jpeg"
+                     alt="Activités et réalisations du cabinet"
+                     loading="lazy">
+
+                <div class="galerie-overlay">
+
+                    <span class="galerie-category">
+                        Nos réalisations
+                    </span>
+
+                    <h3>Nos activités et réalisations</h3>
+
+                    <p>
+                        Retour en images sur les différentes activités
+                        et initiatives menées par Dynamic RHCOM
+                        pour accompagner ses clients et partenaires.
+                    </p>
+
+                    <button class="galerie-view"
+                            aria-label="Voir l'image en grand">
+                        <i class="bx bx-plus"></i>
+                    </button>
+
+                </div>
+            </article>
+
+        </div>
+
+        <!-- PIED DE GALERIE -->
+        <div class="galerie-footer">
+
+            <h3>Construisons ensemble de belles réussites.</h3>
+
+            <p>
+                Vous souhaitez bénéficier de notre expertise
+                ou collaborer avec notre cabinet ?
+                Notre équipe est à votre écoute.
+            </p>
+
+            <a href="contact.html" class="galerie-contact-btn">
+                Contactez-nous
+                <i class="bx bx-right-arrow-alt"></i>
+            </a>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- LIGHTBOX : AGRANDISSEMENT DES IMAGES -->
+
+<div class="galerie-lightbox" id="galerieLightbox">
+
+    <button class="lightbox-close"
+            id="lightboxClose"
+            aria-label="Fermer">
+        <i class="bx bx-x"></i>
+    </button>
+
+    <img src="" alt="Image agrandie" id="lightboxImage">
+
+</div>
+
+        <!-- =========================================
          FORMULAIRE DE CONTACT
     ========================================== -->
 
@@ -491,6 +765,13 @@
 
         </div>
     </section>
+
+
+   
+    <!-- =========================================
+     GALERIE PROFESSIONNELLE DYNAMIC RHCOM
+========================================== -->
+
 
 
    <!-- ==================== PIED DE PAGE ==================== -->
